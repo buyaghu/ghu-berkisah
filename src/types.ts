@@ -80,7 +80,7 @@ export type Story = {
   // lalu ilustrasi (`art`) dan kartu muncul di kiri
   introHook?: {
     phrase: string;
-    art: "ants" | "fish" | "ark" | "fire" | "ram" | "sea" | "basket" | "stars" | "spring";
+    art: "ants" | "fish" | "ark" | "fire" | "ram" | "sea" | "basket" | "stars" | "spring" | "hudhud";
     cardPhrase: string;
     cardTitle: string;
     cardArab?: string;
@@ -171,6 +171,19 @@ export type VisualKey =
   | "springRock"
   | "spring"
   | "goldLocusts"
+  | "emptyBranch"
+  | "hudhudFly"
+  | "hudhudReturn"
+  | "saba"
+  | "sabaThrone"
+  | "sabaSun"
+  | "letter"
+  | "letterFly"
+  | "letterOpen"
+  | "gifts"
+  | "throneEmpty"
+  | "throneAppear"
+  | "glassPalace"
   | "hikmah"
   | "quiz"
   | "outro";

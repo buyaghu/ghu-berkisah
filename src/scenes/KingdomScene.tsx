@@ -9,7 +9,7 @@ import {
 } from "remotion";
 import { Bird, Palace } from "../components/objects";
 import { Clouds, Sky, Sun, wavePath } from "../components/nature";
-import { usePhraseFrame } from "../lib/voice";
+import { usePhraseFrameOr, useVoice } from "../lib/voice";
 import { arabicFont, bodyFont, colors, titleFont } from "../theme";
 import { clamp, type SceneProps } from "./common";
 
@@ -59,12 +59,12 @@ const Gift: React.FC<{ kind: number }> = ({ kind }) => (
 const KingdomBeats: React.FC = () => {
   const frame = useCurrentFrame();
   const { fps, durationInFrames } = useVideoConfig();
-  const ilmuAt = usePhraseFrame("ilmu yang sangat");
-  const rajaAt = usePhraseFrame("menjadi raja");
-  const segalaAt = usePhraseFrame("segala sesuatu");
-  const sombongAt = usePhraseFrame("tidak sombong");
-  const hamdAt = usePhraseFrame("Alhamdulillah");
-  const hambaAt = usePhraseFrame("sebaik-baik hamba");
+  const ilmuAt = usePhraseFrameOr("ilmu yang sangat", 0);
+  const rajaAt = usePhraseFrameOr("menjadi raja", 0);
+  const segalaAt = usePhraseFrameOr("segala sesuatu", 0);
+  const sombongAt = usePhraseFrameOr("tidak sombong", 0);
+  const hamdAt = usePhraseFrameOr("Alhamdulillah", 0);
+  const hambaAt = usePhraseFrameOr("sebaik-baik hamba", 0);
   // Hiasan yang waktunya di luar adegan ini (b <= a) tidak ditampilkan
   const visible = (a: number, b: number) =>
     b <= a + 15 ? 0 : interpolate(frame, [a, a + 15, b, b + 15], [0, 1, 1, 0], clamp);
@@ -176,8 +176,9 @@ const KingdomBeats: React.FC = () => {
 export const KingdomScene: React.FC<SceneProps> = () => {
   const frame = useCurrentFrame();
   const { fps, width, height } = useVideoConfig();
-  const birdsAt = usePhraseFrame("bahasa burung");
-  const giftAt = usePhraseFrame("karunia yang nyata");
+  const voice = useVoice();
+  const birdsAt = usePhraseFrameOr("bahasa burung", 0);
+  const giftAt = usePhraseFrameOr("karunia yang nyata", 100000);
   const glow = interpolate(frame, [giftAt, giftAt + 30], [0, 1], clamp);
 
   return (
@@ -251,7 +252,7 @@ export const KingdomScene: React.FC<SceneProps> = () => {
           );
         })}
       </AbsoluteFill>
-      <KingdomBeats />
+      {voice.text.indexOf("ilmu yang sangat") >= 0 ? <KingdomBeats /> : null}
     </AbsoluteFill>
   );
 };

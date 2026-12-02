@@ -158,6 +158,22 @@ export const shorts: ShortDef[] = [
     introTopic: "doa Nabi Ayyub 'alaihissalam, doa yang bisa kita baca saat sedang sakit",
     sceneIds: ["04-sabar", "05-doa"],
   },
+  {
+    id: "Short-sulaiman-hudhud-1-kabar",
+    storyId: "sulaiman-hudhud",
+    title: "Hud-hud yang Jujur",
+    art: "doa",
+    introTopic: "burung Hud-hud yang berani berkata jujur kepada Nabi Sulaiman 'alaihissalam",
+    sceneIds: ["04-kabar", "06-surat"],
+  },
+  {
+    id: "Short-sulaiman-hudhud-2-karunia",
+    storyId: "sulaiman-hudhud",
+    title: "Secepat Kedipan Mata",
+    art: "doa",
+    introTopic: "singgasana yang datang sebelum mata berkedip, dan ucapan syukur Nabi Sulaiman 'alaihissalam",
+    sceneIds: ["09-singgasana", "10-doa"],
+  },
 ];
 
 export const shortIntroId = (short: ShortDef) => `${short.id}-intro`;

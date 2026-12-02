@@ -36,6 +36,7 @@ import {
   WellScene,
 } from "./YusufScenes";
 import { AyyubGardenScene, GoldLocustsScene, NightGardenScene, SpringScene } from "./AyyubScenes";
+import { EmptyBranchScene, GiftsScene, GlassPalaceScene, HudhudFlyScene, LetterScene, SabaScene, ThroneScene } from "./HudhudScenes";
 import { StormScene } from "./StormScene";
 import { SwallowScene } from "./SwallowScene";
 
@@ -125,6 +126,19 @@ export const visuals: Record<VisualKey, VisualConfig> = {
   springRock: { component: SpringScene, avatar: true, captionsLeft: 330 },
   spring: { component: SpringScene, avatar: true, captionsLeft: 330 },
   goldLocusts: { component: GoldLocustsScene, avatar: true, captionsLeft: 330 },
+  emptyBranch: { component: EmptyBranchScene, avatar: true, captionsLeft: 330 },
+  hudhudFly: { component: HudhudFlyScene, avatar: true, captionsLeft: 330 },
+  hudhudReturn: { component: HudhudFlyScene, avatar: true, captionsLeft: 330 },
+  saba: { component: SabaScene, avatar: true, captionsLeft: 330 },
+  sabaThrone: { component: SabaScene, avatar: true, captionsLeft: 330 },
+  sabaSun: { component: SabaScene, avatar: true, captionsLeft: 330 },
+  letter: { component: LetterScene, avatar: true, captionsLeft: 330 },
+  letterFly: { component: LetterScene, avatar: true, captionsLeft: 330 },
+  letterOpen: { component: LetterScene, avatar: true, captionsLeft: 330 },
+  gifts: { component: GiftsScene, avatar: true, captionsLeft: 330 },
+  throneEmpty: { component: ThroneScene, avatar: true, captionsLeft: 330 },
+  throneAppear: { component: ThroneScene, avatar: true, captionsLeft: 330 },
+  glassPalace: { component: GlassPalaceScene, avatar: true, captionsLeft: 330 },
   doa: { component: DoaScene, avatar: false, captionsLeft: null },
   shore: { component: ShoreScene, avatar: true, captionsLeft: 330 },
   return: { component: ReturnScene, avatar: true, captionsLeft: 330 },
