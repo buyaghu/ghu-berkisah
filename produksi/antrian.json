@@ -347,16 +347,20 @@
   "paket": 10,
   "kisah": "sulaiman-hudhud",
   "judul": "Nabi Sulaiman & Burung Hud-hud",
-  "status": "antri",
-  "catatan": "QS. An-Naml: 20–44",
+  "status": "siap_rilis",
+  "catatan": "STATUS TERBARU: 2 Des 2026 12.20 WIB (Claude, sesi produksi terjadwal): long 06:43 + 2 Shorts (01:27, 01:37) dirender & disimpan di repo privat rilis/2026-12-02/ (sha256.txt, parts/, youtube-meta.json). Belum diunggah; dikerjakan tugas 'Upload YouTube harian' 15.01. Sumber: Al-Qur'an saja, QS. An-Naml: 16–17, 20–31, 35–36, 38–44. Nama ratu Saba & nama 'orang yang mempunyai ilmu dari Kitab' tidak disebut (disebut terang di naskah bahwa Al-Qur'an tidak menyebutkannya); isi hadiah & rincian israiliyyat tidak dipakai. Tidak ada manusia/jin/nabi yang digambar. VO ElevenLabs eleven_v4 suara Ghu, ±5.707 kredit. Cek: naskah ke ustadz, lafal 'Haadzaa min fadhli rabbii' & 'Bismillahirrahmanirrahim', timing subtitle (perkiraan dari jeda suara). Riwayat: QS. An-Naml: 20–44",
   "tayang": {
    "long": "2026-12-02T16:30+07:00",
    "short1": "2026-12-03T16:30+07:00",
    "short2": "2026-12-04T16:30+07:00"
   },
-  "shorts": [],
+  "shorts": [
+   "Short-sulaiman-hudhud-1-kabar",
+   "Short-sulaiman-hudhud-2-karunia"
+  ],
   "youtube": {},
-  "instagram": {}
+  "instagram": {},
+  "rilis_dir": "rilis/2026-12-02"
  },
  {
   "paket": 11,
