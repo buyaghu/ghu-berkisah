@@ -11,7 +11,6 @@
  * Publikasi tetap dikerjakan sesi 16.30 / Buya.
  */
 const BATAS_VIDEO = 25;
-const BAHASA = 'id'; // bahasa audio & metadata semua video Ghu Berkisah
 
 function tandaiDibuatUntukAnak() {
   const ch = YouTube.Channels.list('contentDetails', { mine: true });
@@ -24,7 +23,6 @@ function tandaiDibuatUntukAnak() {
 
   const vids = YouTube.Videos.list('status,snippet', { id: ids.join(',') });
   (vids.items || []).forEach(function (v) {
-    perbaikiBahasa(v);
     const s = v.status;
     if (s.selfDeclaredMadeForKids === true) return;
     if (s.uploadStatus !== 'processed' && s.uploadStatus !== 'uploaded') return;
@@ -43,25 +41,6 @@ function tandaiDibuatUntukAnak() {
     YouTube.Videos.update({ id: v.id, status: status }, 'status');
     console.log('Ditandai untuk anak: ' + v.id + ' | ' + v.snippet.title);
   });
-}
-
-/**
- * Set bahasa audio & bahasa metadata ke Indonesia bila belum.
- * part=snippet menimpa semua field snippet: judul, deskripsi, tag, kategori disalin apa adanya.
- */
-function perbaikiBahasa(v) {
-  const sn = v.snippet;
-  if (sn.defaultAudioLanguage === BAHASA && sn.defaultLanguage === BAHASA) return;
-  const snippet = {
-    title: sn.title,
-    description: sn.description,
-    categoryId: sn.categoryId,
-    defaultLanguage: BAHASA,
-    defaultAudioLanguage: BAHASA
-  };
-  if (sn.tags) snippet.tags = sn.tags;
-  YouTube.Videos.update({ id: v.id, snippet: snippet }, 'snippet');
-  console.log('Bahasa diset Indonesia: ' + v.id + ' | ' + sn.title);
 }
 
 /** Jalankan sekali secara manual untuk memasang pemicu tiap 10 menit. */
