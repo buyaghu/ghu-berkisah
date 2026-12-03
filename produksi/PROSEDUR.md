@@ -92,6 +92,8 @@ Akun:
    Simpan videoId di `antrian.json`; status → `tayang_long` / `tayang_short1` / `selesai`.
    Catatan: sejak 11 Nov, PUT `publishAt`/`selfDeclaredMadeForKids` sering ditolak (403), sehingga video tetap
    *private*. Jika begitu, catat di `antrian.json` dan minta Kakak mengatur "dibuat untuk anak" + publikasi di YouTube Studio.
+   Sejak Des 2026: "dibuat untuk anak" diisi otomatis oleh Apps Script milik channel (`produksi/apps-script/`, tiap 10 menit).
+   Sesi 16.30 cukup cek `madeForKids=true` lalu set Publik dengan `YOUTUBE_UPDATE_VIDEO`; bila masih false lewat 16.30, laporkan (cek pemicu Apps Script).
 4. **Reels Instagram (16.30)** untuk Shorts: akun Composio `instagram_feeler-oftly` (cek username `ghuberkisah` dengan
    INSTAGRAM_GET_USER_INFO, kalau bukan, berhenti). Reels tidak bergantung pada YouTube: tetap posting walau upload
    YouTube gagal/tertunda, dan posting juga Shorts yang terlewat (tanggal sudah lewat, `instagram` masih kosong). Cek 5 media terakhir agar tidak posting ganda, unggah
