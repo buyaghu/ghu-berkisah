@@ -11,7 +11,7 @@ Pedoman wajib tetap di `CLAUDE.md`; di sini hanya cara berpindah tangan dengan a
 | Naskah, adegan, render, lint | ya: Node, Remotion, `ffmpeg` | butuh `npm ci`, `ffmpeg` |
 | Suara Ghu (VO) dan SFX | skrip `npm run voiceover` / `npm run sfx` | butuh `ELEVENLABS_API_KEY` (atau konektor ElevenLabs) |
 | Video dan suara dari repo privat | `git clone` biasa | butuh akses **baca dan tulis** ke `buyaghu/claude-proyek` |
-| Unggah YouTube dan Reels Instagram | langkah dan aturan di `PROSEDUR.md` §2 | butuh **konektor Composio** (akun YouTube Ghu Berkisah dan Instagram @buyaaghu) |
+| Unggah YouTube dan Reels Instagram | langkah dan aturan di `PROSEDUR.md` §2 | butuh **konektor Composio** (akun YouTube Ghu Berkisah dan Instagram @ghuberkisah) |
 | Penjadwalan otomatis | tidak ada di repo | Claude: tugas terjadwal. Codex: membuat sendiri **tugas sekali-jalan** atas perintah Kakak (terbukti di repo `warungkomen`, Day 3, 9 Nov 2026) |
 
 Nama alat di `PROSEDUR.md` (mis. `YOUTUBE_MULTIPART_UPLOAD_VIDEO`, `INSTAGRAM_POST_IG_USER_MEDIA`) adalah
@@ -65,7 +65,7 @@ tugas sekali-jalan** untuk publish pada jam yang ditentukan. Untuk Ghu Berkisah:
 
 ## Pola Reels Instagram: container dulu, publish terjadwal
 
-1. Cek akun dan username `buyaaghu`, lalu cek 5 media terakhir (cegah duplikat).
+1. Cek akun dan username `ghuberkisah`, lalu cek 5 media terakhir (cegah duplikat).
 2. Buat container REELS (`share_to_feed: true`, `thumb_offset: 2000`, caption dari `naskah/<kisah>-shorts.md`),
    tunggu sampai status `FINISHED`. Menurut dokumentasi Meta container kedaluwarsa dalam ±24 jam (verifikasi),
    jadi buat pada hari yang sama dengan publish.

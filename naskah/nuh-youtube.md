@@ -47,7 +47,7 @@ Artinya: Dengan nama Allah di waktu berlayar dan berlabuhnya. Sungguh, Tuhanku b
 
 Para nabi tidak digambarkan wajah maupun tubuhnya.
 
-📸 Ikuti juga Instagram Ghu: @buyaaghu
+📸 Ikuti juga Instagram Ghu: @ghuberkisah
 
 #KisahNabi #NabiNuh #KisahIslamiAnak #CeritaAnakMuslim #DoaBerlayar
 

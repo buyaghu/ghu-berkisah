@@ -51,7 +51,7 @@ Artinya: Ya Tuhanku, tambahkanlah ilmu kepadaku. (QS. Thaha: 114)
 
 Para nabi tidak digambarkan wajah maupun tubuhnya. Tokoh-tokoh lain dalam kisah juga tidak digambar, cukup lewat perahu, dinding, rumah, dan jejak kaki.
 
-📸 Ikuti juga Instagram Ghu: @buyaaghu
+📸 Ikuti juga Instagram Ghu: @ghuberkisah
 ▶️ YouTube: Ghu Berkisah
 
 #KisahNabi #NabiMusa #NabiKhidir #KisahIslamiAnak #CeritaAnakMuslim

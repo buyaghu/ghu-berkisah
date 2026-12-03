@@ -1,7 +1,7 @@
 # Shorts / Reels: Kisah Nabi Musa & Laut yang Terbelah
 
 Dua video vertikal (1080×1920) dari video panjang. Susunannya: layar judul + VO pembuka Ghu → potongan kisah →
-kartu penutup + VO ajakan follow & subscribe. Satu file dipakai untuk **YouTube Shorts** dan **Instagram Reels @buyaaghu**.
+kartu penutup + VO ajakan follow & subscribe. Satu file dipakai untuk **YouTube Shorts** dan **Instagram Reels @ghuberkisah**.
 
 ---
 
@@ -18,7 +18,7 @@ Lalu Allah memerintahkan: "Pukullah laut itu dengan tongkatmu!" Maka laut terbel
 
 📖 QS. Asy-Syu'ara: 61–63 · QS. Thaha: 77
 ▶️ Kisah lengkapnya ada di YouTube: Ghu Berkisah (link di bio)
-📸 Follow @buyaaghu untuk kisah nabi berikutnya!
+📸 Follow @ghuberkisah untuk kisah nabi berikutnya!
 
 #KisahNabi #NabiMusa #KisahIslamiAnak #CeritaAnakMuslim #ParentingIslami #TawakalKepadaAllah
 
@@ -39,13 +39,13 @@ Rabbisy rahlii shadrii, wa yassir lii amrii
 
 Yuk hafalkan bersama Ghu, dan baca saat akan belajar atau menghadapi hal yang sulit! 💛
 ▶️ Kisah lengkapnya ada di YouTube: Ghu Berkisah (link di bio)
-📸 Follow @buyaaghu untuk kisah nabi berikutnya!
+📸 Follow @ghuberkisah untuk kisah nabi berikutnya!
 
 #DoaAnak #DoaNabiMusa #KisahNabi #HafalanDoa #AnakMuslim #KisahIslamiAnak
 
 ---
 
 ## Catatan unggah
-- **YouTube Shorts:** pilih *"Ya, dibuat untuk anak-anak"*. Di deskripsi tambahkan: "📸 Instagram: @buyaaghu".
+- **YouTube Shorts:** pilih *"Ya, dibuat untuk anak-anak"*. Di deskripsi tambahkan: "📸 Instagram: @ghuberkisah".
 - **Instagram Reels:** cover dari frame judul (`thumb_offset: 2000`).
 - Render: `npx remotion render Short-musa-laut-1-laut-terbelah` / `Short-musa-laut-2-doa`.

@@ -14,7 +14,7 @@ export const channelDefaults: ChannelArtProps = {
   name: "Ghu Berkisah",
   tagline: "Kisah Nabi & Hikmah untuk Anak",
   // Akun Instagram resmi
-  instagram: "@buyaaghu",
+  instagram: "@ghuberkisah",
 };
 
 const background = `radial-gradient(circle at 50% 45%, ${colors.cream}, ${colors.pinkSoft} 60%, ${colors.lavender})`;

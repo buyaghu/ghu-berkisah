@@ -49,7 +49,7 @@ Artinya: Cukuplah Allah (menjadi penolong) bagi kami, dan Dia sebaik-baik pelind
 
 Para nabi tidak digambarkan wajah maupun tubuhnya. Patung digambar sebagai batu polos.
 
-📸 Ikuti juga Instagram Ghu: @buyaaghu
+📸 Ikuti juga Instagram Ghu: @ghuberkisah
 
 #KisahNabi #NabiIbrahim #KisahIslamiAnak #CeritaAnakMuslim #Hasbunallah
 

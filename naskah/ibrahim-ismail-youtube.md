@@ -46,7 +46,7 @@ Artinya: Ya Tuhanku, anugerahkanlah kepadaku (seorang anak) yang termasuk orang-
 
 Para nabi tidak digambarkan wajah maupun tubuhnya, dan tidak ada adegan penyembelihan.
 
-📸 Ikuti juga Instagram Ghu: @buyaaghu
+📸 Ikuti juga Instagram Ghu: @ghuberkisah
 
 #KisahNabi #NabiIbrahim #NabiIsmail #KisahIslamiAnak #CeritaAnakMuslim
 

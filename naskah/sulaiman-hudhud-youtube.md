@@ -57,7 +57,7 @@ Artinya: Ini termasuk karunia Tuhanku, untuk mengujiku, apakah aku bersyukur ata
 Para nabi tidak digambarkan wajah maupun tubuhnya. Ratu Saba, jin, dan manusia lain dalam kisah juga tidak
 digambar, cukup lewat istana, burung Hud-hud, kota Saba, surat bersegel, peti hadiah, singgasana, dan lantai kaca.
 
-📸 Ikuti juga Instagram Ghu: @buyaaghu
+📸 Ikuti juga Instagram Ghu: @ghuberkisah
 ▶️ YouTube: Ghu Berkisah
 
 #KisahNabi #NabiSulaiman #BurungHudhud #KisahIslamiAnak #CeritaAnakMuslim

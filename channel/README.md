@@ -1,6 +1,6 @@
 # Paket Channel YouTube
 
-**Akun resmi:** YouTube **Ghu Berkisah** · Instagram **[@buyaaghu](https://instagram.com/buyaaghu)**
+**Akun resmi:** YouTube **Ghu Berkisah** · Instagram **[@ghuberkisah](https://instagram.com/ghuberkisah)**
 
 ## 1. Nama channel
 
@@ -35,7 +35,7 @@
 >
 > Video baru setiap pekan, insya Allah. Yuk, belajar dan berkisah bersama Ghu!
 >
-> 📸 Instagram: @buyaaghu
+> 📸 Instagram: @ghuberkisah
 
 ## 3. Kata kunci channel
 
@@ -96,18 +96,17 @@ npx remotion still Channel-Banner channel/banner.png
 npx remotion still Channel-FotoProfil channel/foto-profil.png
 ```
 
-## 9. Profil Instagram @buyaaghu
+## 9. Profil Instagram @ghuberkisah
 
-Akun ini juga dipakai untuk komik parenting harian "Buya & Ghu"; bio menggabungkan keduanya.
-Instagram tidak mengizinkan bio diubah lewat API, jadi diganti manual lewat **Edit profil**.
+Sejak 3 Des 2026 akun ini (dulu @buyaaghu) **khusus untuk konten Ghu Berkisah**: kisah nabi & sahabat nabi untuk anak.
+Instagram tidak mengizinkan nama/bio diubah lewat API, jadi diganti manual lewat **Edit profil**.
 
-- **Nama**: tetap `Buya & Ghu | Komik Parenting`.
-- **Bio** (145/150 karakter):
+- **Nama**: `Ghu Berkisah | Kisah Nabi untuk Anak`.
+- **Bio** (usulan):
 
   ```
-  Komik parenting islami & kisah nabi untuk anak 🤍
-  ✏️ Komik baru tiap hari
-  📖 Kisah nabi bareng Ghu tiap pekan
+  Kisah nabi & sahabat nabi untuk anak 🤍
+  📖 Bersama Ghu, dari Al-Qur'an & hadits shahih
   ▶️ IG resmi YouTube Ghu Berkisah 👇
   ```
 - **Tautan**: link channel YouTube Ghu Berkisah (wajib, karena 👇 menunjuk ke sini dan caption Reels menulis "link di bio").

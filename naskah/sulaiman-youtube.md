@@ -40,7 +40,7 @@ Rabbi auzi'nii an asykura ni'matakallatii an'amta 'alayya wa 'alaa waalidayya wa
 
 Kisah ini hanya mengambil dari Al-Qur'an dan hadits shahih. Para nabi tidak digambarkan wajah maupun tubuhnya.
 
-📸 Ikuti juga Instagram Ghu: @buyaaghu
+📸 Ikuti juga Instagram Ghu: @ghuberkisah
 
 #KisahNabi #NabiSulaiman #KisahIslamiAnak #CeritaAnakMuslim #AnNaml
 

@@ -1,7 +1,7 @@
 # Shorts / Reels: Kisah Nabi Ibrahim & Api yang Dingin
 
 Dua video vertikal (1080×1920) dari video panjang. Susunannya: layar judul + VO pembuka Ghu → potongan kisah →
-kartu penutup + VO ajakan follow & subscribe. Satu file dipakai untuk **YouTube Shorts** dan **Instagram Reels @buyaaghu**.
+kartu penutup + VO ajakan follow & subscribe. Satu file dipakai untuk **YouTube Shorts** dan **Instagram Reels @ghuberkisah**.
 
 ---
 
@@ -19,7 +19,7 @@ Kaumnya menyalakan api yang menyala-nyala dan melemparkan Nabi Ibrahim ke dalamn
 
 📖 QS. Al-Anbiya: 68–69 · Ash-Shaffat: 97
 ▶️ Kisah lengkapnya ada di YouTube: Ghu Berkisah (link di bio)
-📸 Follow @buyaaghu untuk kisah nabi berikutnya!
+📸 Follow @ghuberkisah untuk kisah nabi berikutnya!
 
 #KisahNabi #NabiIbrahim #KisahIslamiAnak #CeritaAnakMuslim #ParentingIslami #AnakSholehah #BelajarIslam
 
@@ -42,13 +42,13 @@ Ibnu Abbas menceritakan, kalimat ini diucapkan Nabi Ibrahim ketika dilemparkan k
 
 Yuk hafalkan bersama Ghu! 💛
 ▶️ Kisah lengkapnya ada di YouTube: Ghu Berkisah (link di bio)
-📸 Follow @buyaaghu untuk kisah nabi berikutnya!
+📸 Follow @ghuberkisah untuk kisah nabi berikutnya!
 
 #DoaAnak #Hasbunallah #KisahNabi #NabiIbrahim #HafalanDoa #AnakMuslim #KisahIslamiAnak
 
 ---
 
 ## Catatan unggah
-- **YouTube Shorts:** pilih *"Ya, dibuat untuk anak-anak"*. Di deskripsi tambahkan: "📸 Instagram: @buyaaghu".
+- **YouTube Shorts:** pilih *"Ya, dibuat untuk anak-anak"*. Di deskripsi tambahkan: "📸 Instagram: @ghuberkisah".
 - **Instagram Reels:** batas durasi 3 menit; cover dari frame judul (`thumb_offset: 2000`).
 - Render ulang: `npx remotion render Short-ibrahim-api-1-api-dingin` / `Short-ibrahim-api-2-tawakal`.
