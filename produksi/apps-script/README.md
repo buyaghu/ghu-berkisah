@@ -5,6 +5,7 @@ selalu `madeForKids=false` dan Buya harus mengubahnya manual di YouTube Studio.
 
 Solusi: skrip kecil `MadeForKids.gs` berjalan di Google Apps Script **atas nama akun channel Ghu Berkisah**,
 tiap 10 menit. Video baru yang belum ditandai langsung diubah menjadi "Dibuat untuk anak-anak".
+Skrip juga menyetel bahasa audio & metadata video ke Indonesia (`id`) bila belum.
 Tanpa token di repo, tanpa audit API, gratis. Privasi dan jadwal video tidak disentuh.
 
 ## Pemasangan (sekali, ±5 menit, oleh Buya)
