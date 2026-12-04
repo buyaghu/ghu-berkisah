@@ -49,7 +49,7 @@ Artinya: Ya Tuhanku, lapangkanlah dadaku, dan mudahkanlah untukku urusanku. (QS.
 
 Para nabi tidak digambarkan wajah maupun tubuhnya. Fir'aun dan pasukannya juga tidak digambar, cukup panji, debu, dan suara derap.
 
-📸 Ikuti juga Instagram Ghu: @ghuberkisah
+📸 Ikuti juga Instagram Ghu: @rumahghu
 
 #KisahNabi #NabiMusa #KisahIslamiAnak #CeritaAnakMuslim #Asyura
 

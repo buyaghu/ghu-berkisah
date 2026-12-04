@@ -1,6 +1,6 @@
 # Paket Channel YouTube
 
-**Akun resmi:** YouTube **Ghu Berkisah** · Instagram **[@ghuberkisah](https://instagram.com/ghuberkisah)**
+**Akun resmi:** YouTube **Ghu Berkisah** · Instagram **[@rumahghu](https://instagram.com/rumahghu)**
 
 ## 1. Nama channel
 
@@ -35,7 +35,7 @@
 >
 > Video baru setiap pekan, insya Allah. Yuk, belajar dan berkisah bersama Ghu!
 >
-> 📸 Instagram: @ghuberkisah
+> 📸 Instagram: @rumahghu
 
 ## 3. Kata kunci channel
 
@@ -96,7 +96,7 @@ npx remotion still Channel-Banner channel/banner.png
 npx remotion still Channel-FotoProfil channel/foto-profil.png
 ```
 
-## 9. Profil Instagram @ghuberkisah
+## 9. Profil Instagram @rumahghu
 
 Sejak 3 Des 2026 akun ini (dulu @buyaaghu) **khusus untuk konten Ghu Berkisah**: kisah nabi & sahabat nabi untuk anak.
 Instagram tidak mengizinkan nama/bio diubah lewat API, jadi diganti manual lewat **Edit profil**.

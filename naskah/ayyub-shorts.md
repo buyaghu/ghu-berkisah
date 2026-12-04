@@ -1,7 +1,7 @@
 # Shorts / Reels: Kisah Nabi Ayyub yang Sangat Sabar
 
 Dua video vertikal (1080×1920) dari video panjang. Susunannya: layar judul + VO pembuka Ghu → potongan kisah →
-kartu penutup + VO ajakan follow & subscribe. Satu file dipakai untuk **YouTube Shorts** dan **Instagram Reels @ghuberkisah**.
+kartu penutup + VO ajakan follow & subscribe. Satu file dipakai untuk **YouTube Shorts** dan **Instagram Reels @rumahghu**.
 
 ---
 
@@ -15,7 +15,7 @@ Hentakkan Kakimu, Muncul Air Sejuk! 💧 | Kisah Nabi Ayyub #shorts
 Nabi Ayyub 'alaihissalam sabar saat diuji dengan sakit. Lalu Allah berfirman: "Hentakkanlah kakimu. Inilah air yang sejuk untuk mandi dan untuk minum." Air pun memancar dari tanah, dan Allah menyembuhkan beliau! 💧
 📖 QS. Shad: 42 · QS. Al-Anbiya: 84
 ▶️ Kisah lengkapnya di channel Ghu Berkisah
-📸 Instagram: @ghuberkisah
+📸 Instagram: @rumahghu
 #shorts #KisahNabi #NabiAyyub #KisahIslamiAnak #Sabar
 
 **Caption Reels (Instagram):**
@@ -28,7 +28,7 @@ Setelah kesulitan, Allah datangkan kemudahan. Bagi Allah, tidak ada yang sulit. 
 
 📖 QS. Shad: 42 · QS. Al-Anbiya: 84
 ▶️ Kisah lengkapnya ada di YouTube: Ghu Berkisah (link di bio)
-📸 Follow @ghuberkisah untuk kisah nabi berikutnya!
+📸 Follow @rumahghu untuk kisah nabi berikutnya!
 
 #KisahNabi #NabiAyyub #KisahIslamiAnak #CeritaAnakMuslim #Sabar
 
@@ -44,7 +44,7 @@ Doa Nabi Ayyub Saat Sakit 🤲 | Hafalan Doa Anak #shorts
 Saat sakit, Nabi Ayyub 'alaihissalam tetap sabar dan hanya mengadu kepada Allah. Yuk hafalkan doa beliau dari Al-Qur'an: "Annii massaniyadh dhurru wa anta arhamur raahimiin." 🤲
 📖 QS. Shad: 41 · QS. Al-Anbiya: 83
 ▶️ Kisah lengkapnya di channel Ghu Berkisah
-📸 Instagram: @ghuberkisah
+📸 Instagram: @rumahghu
 #shorts #DoaAnak #KisahNabi #NabiAyyub #DoaSaatSakit
 
 **Caption Reels (Instagram):**
@@ -59,13 +59,13 @@ Annii massaniyadh dhurru wa anta arhamur raahimiin
 Sabar bukan berarti tidak boleh sedih. Sabar artinya tetap taat, dan menceritakan kesedihan kita kepada Allah. 💛
 
 ▶️ Kisah lengkapnya ada di YouTube: Ghu Berkisah (link di bio)
-📸 Follow @ghuberkisah untuk kisah nabi berikutnya!
+📸 Follow @rumahghu untuk kisah nabi berikutnya!
 
 #DoaAnak #KisahNabi #NabiAyyub #DoaSaatSakit #HafalanDoa #AnakMuslim #KisahIslamiAnak
 
 ---
 
 ## Catatan unggah
-- **YouTube Shorts:** pilih *"Ya, dibuat untuk anak-anak"*. Di deskripsi tambahkan: "📸 Instagram: @ghuberkisah".
+- **YouTube Shorts:** pilih *"Ya, dibuat untuk anak-anak"*. Di deskripsi tambahkan: "📸 Instagram: @rumahghu".
 - **Instagram Reels:** cover dari frame judul (`thumb_offset: 2000`).
 - Render: `npx remotion render Short-ayyub-1-air-sejuk` / `Short-ayyub-2-doa`.

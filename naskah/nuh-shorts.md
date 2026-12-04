@@ -1,7 +1,7 @@
 # Shorts / Reels: Kisah Nabi Nuh
 
 Dua video vertikal (1080×1920) dari video panjang. Susunannya: layar judul + VO pembuka Ghu → potongan kisah →
-kartu penutup + VO ajakan follow & subscribe. Satu file dipakai untuk **YouTube Shorts** dan **Instagram Reels @ghuberkisah**.
+kartu penutup + VO ajakan follow & subscribe. Satu file dipakai untuk **YouTube Shorts** dan **Instagram Reels @rumahghu**.
 
 ---
 
@@ -19,7 +19,7 @@ Sabar dan taat kepada Allah, ya teman-teman!
 
 📖 QS. Hud: 36–39 · Al-Qamar: 13
 ▶️ Kisah lengkapnya ada di YouTube: Ghu Berkisah (link di bio)
-📸 Follow @ghuberkisah untuk kisah nabi berikutnya!
+📸 Follow @rumahghu untuk kisah nabi berikutnya!
 
 #KisahNabi #NabiNuh #KisahIslamiAnak #CeritaAnakMuslim #ParentingIslami #AnakSholehah #BelajarIslam
 
@@ -42,13 +42,13 @@ Lalu Allah menyelamatkan Nabi Nuh dan orang-orang beriman; kapal berlabuh di ata
 
 Yuk hafalkan bersama Ghu! 💛
 ▶️ Kisah lengkapnya ada di YouTube: Ghu Berkisah (link di bio)
-📸 Follow @ghuberkisah untuk kisah nabi berikutnya!
+📸 Follow @rumahghu untuk kisah nabi berikutnya!
 
 #DoaAnak #DoaNabiNuh #KisahNabi #HafalanDoa #AnakMuslim #KisahIslamiAnak #BelajarIslam
 
 ---
 
 ## Catatan unggah
-- **YouTube Shorts:** pilih *"Ya, dibuat untuk anak-anak"*. Di deskripsi tambahkan: "📸 Instagram: @ghuberkisah".
+- **YouTube Shorts:** pilih *"Ya, dibuat untuk anak-anak"*. Di deskripsi tambahkan: "📸 Instagram: @rumahghu".
 - **Instagram Reels:** batas durasi 3 menit; cover dari frame judul (`thumb_offset: 2000`).
 - Render ulang: `npx remotion render Short-nuh-1-kapal` / `Short-nuh-2-doa`.

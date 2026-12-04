@@ -63,7 +63,7 @@ Artinya: Matikanlah aku dalam keadaan Islam dan gabungkanlah aku dengan orang-or
 Para nabi tidak digambarkan wajah maupun tubuhnya. Tokoh-tokoh lain dalam kisah juga tidak digambar,
 cukup lewat langit berbintang, sumur, kafilah unta, istana, jendela penjara, karung gandum, baju, dan cahaya.
 
-📸 Ikuti juga Instagram Ghu: @ghuberkisah
+📸 Ikuti juga Instagram Ghu: @rumahghu
 ▶️ YouTube: Ghu Berkisah
 
 #KisahNabi #NabiYusuf #SuratYusuf #KisahIslamiAnak #CeritaAnakMuslim

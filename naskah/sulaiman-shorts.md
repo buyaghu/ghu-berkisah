@@ -3,7 +3,7 @@
 Dua video vertikal (1080×1920) dari video panjang. Susunannya: layar judul + VO pembuka Ghu
 ("Bismillah. Assalamu'alaikum… Perkenalkan, nama saya Ghu…") → potongan kisah → kartu penutup + VO
 ajakan ("Jangan lupa follow akun aku ini, dan subscribe juga channel aku… ilal liqo!"). Satu file dipakai untuk **YouTube Shorts** dan
-**Instagram Reels @ghuberkisah** sekaligus.
+**Instagram Reels @rumahghu** sekaligus.
 
 ---
 
@@ -21,7 +21,7 @@ Yuk, belajar peduli dan berbaik sangka seperti semut kecil ini!
 
 📖 QS. An-Naml: 18
 ▶️ Kisah lengkapnya ada di YouTube: Ghu Berkisah (link di bio)
-📸 Follow @ghuberkisah untuk kisah nabi berikutnya!
+📸 Follow @rumahghu untuk kisah nabi berikutnya!
 
 #KisahNabi #NabiSulaiman #KisahIslamiAnak #CeritaAnakMuslim #ParentingIslami #AnakSholehah #BelajarIslam
 
@@ -42,7 +42,7 @@ Nabi Sulaiman punya kerajaan yang sangat besar, tapi beliau tetap rendah hati da
 
 Yuk hafalkan bersama Ghu! 💛
 ▶️ Kisah lengkapnya ada di YouTube: Ghu Berkisah (link di bio)
-📸 Follow @ghuberkisah untuk kisah nabi berikutnya!
+📸 Follow @rumahghu untuk kisah nabi berikutnya!
 
 #DoaAnak #DoaNabiSulaiman #KisahNabi #HafalanDoa #AnakMuslim #KisahIslamiAnak #BelajarIslam
 
@@ -54,7 +54,7 @@ Yuk hafalkan bersama Ghu! 💛
   Tautkan ke video panjang lewat fitur *"Video terkait"*.
 - **Instagram Reels:** pilih sampul (cover) dari frame judul. Bagian penting video sudah diletakkan
   di area aman, tidak tertutup tombol & caption Instagram.
-- Kartu penutup menyebut channel YouTube **Ghu Berkisah** dan Instagram resmi **@ghuberkisah**.
+- Kartu penutup menyebut channel YouTube **Ghu Berkisah** dan Instagram resmi **@rumahghu**.
   Keduanya diatur di `channelDefaults` (`src/ChannelArt.tsx`).
-- Di deskripsi YouTube Shorts, tambahkan: "📸 Instagram: @ghuberkisah".
+- Di deskripsi YouTube Shorts, tambahkan: "📸 Instagram: @rumahghu".
 - Render ulang: `npx remotion render Short-sulaiman-1-semut-peduli` / `Short-sulaiman-2-doa`.

@@ -1,7 +1,7 @@
 # AGENTS.md — Ghu Berkisah
 
 Berlaku untuk agen AI mana pun (Codex, Claude Code, dll.). Proyek: animasi kisah nabi untuk anak
-(Remotion), channel YouTube **Ghu Berkisah** dan Instagram **@ghuberkisah**.
+(Remotion), channel YouTube **Ghu Berkisah** dan Instagram **@rumahghu**.
 
 ## Baca urut sebelum bekerja
 
