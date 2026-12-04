@@ -46,7 +46,7 @@ Artinya: Tidak ada Tuhan selain Engkau, Maha Suci Engkau. Sungguh, aku termasuk 
 
 Kisah ini hanya mengambil dari Al-Qur'an dan hadits shahih. Para nabi tidak digambarkan wajah maupun tubuhnya.
 
-📸 Ikuti juga Instagram Ghu: @ghuberkisah
+📸 Ikuti juga Instagram Ghu: @rumahghu
 
 #KisahNabi #NabiYunus #KisahIslamiAnak #CeritaAnakMuslim #DoaNabiYunus
 

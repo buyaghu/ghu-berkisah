@@ -1,7 +1,7 @@
 # Shorts / Reels: Kisah Nabi Yunus
 
 Dua video vertikal (1080×1920) dari video panjang. Susunannya: layar judul + VO pembuka Ghu → potongan kisah →
-kartu penutup + VO ajakan follow & subscribe. Satu file dipakai untuk **YouTube Shorts** dan **Instagram Reels @ghuberkisah**.
+kartu penutup + VO ajakan follow & subscribe. Satu file dipakai untuk **YouTube Shorts** dan **Instagram Reels @rumahghu**.
 
 ---
 
@@ -19,7 +19,7 @@ Allah selalu mendengar kita, di mana pun kita berada!
 
 📖 QS. Al-Anbiya: 87 · As-Saffat: 142–144
 ▶️ Kisah lengkapnya ada di YouTube: Ghu Berkisah (link di bio)
-📸 Follow @ghuberkisah untuk kisah nabi berikutnya!
+📸 Follow @rumahghu untuk kisah nabi berikutnya!
 
 #KisahNabi #NabiYunus #KisahIslamiAnak #CeritaAnakMuslim #ParentingIslami #AnakSholehah #BelajarIslam
 
@@ -42,13 +42,13 @@ Rasulullah ﷺ bersabda, tidaklah seorang muslim berdoa dengan doa ini untuk sua
 
 Yuk hafalkan bersama Ghu! 💛
 ▶️ Kisah lengkapnya ada di YouTube: Ghu Berkisah (link di bio)
-📸 Follow @ghuberkisah untuk kisah nabi berikutnya!
+📸 Follow @rumahghu untuk kisah nabi berikutnya!
 
 #DoaAnak #DoaNabiYunus #KisahNabi #HafalanDoa #AnakMuslim #KisahIslamiAnak #BelajarIslam
 
 ---
 
 ## Catatan unggah
-- **YouTube Shorts:** pilih *"Ya, dibuat untuk anak-anak"*. Di deskripsi tambahkan: "📸 Instagram: @ghuberkisah".
+- **YouTube Shorts:** pilih *"Ya, dibuat untuk anak-anak"*. Di deskripsi tambahkan: "📸 Instagram: @rumahghu".
 - **Instagram Reels:** batas durasi 3 menit; cover dari frame judul (`thumb_offset: 2000`).
 - Render ulang: `npx remotion render Short-yunus-1-kegelapan` / `Short-yunus-2-doa`.

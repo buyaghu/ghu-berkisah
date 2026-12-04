@@ -28,7 +28,7 @@ Shorts, thumbnail, dan aset channel.
 
 ## Akun resmi
 
-- YouTube: **Ghu Berkisah** · Instagram: **@ghuberkisah** (`channelDefaults` di `src/ChannelArt.tsx`).
+- YouTube: **Ghu Berkisah** · Instagram: **@rumahghu** (`channelDefaults` di `src/ChannelArt.tsx`).
   Cantumkan keduanya di deskripsi video, caption, dan kartu penutup Shorts/Reels.
 
 ## Privasi Ghu

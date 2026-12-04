@@ -1,7 +1,7 @@
 # Shorts / Reels: Kisah Nabi Ibrahim, Ismail & Ketaatan
 
 Dua video vertikal (1080×1920) dari video panjang. Susunannya: layar judul + VO pembuka Ghu → potongan kisah →
-kartu penutup + VO ajakan follow & subscribe. Satu file dipakai untuk **YouTube Shorts** dan **Instagram Reels @ghuberkisah**.
+kartu penutup + VO ajakan follow & subscribe. Satu file dipakai untuk **YouTube Shorts** dan **Instagram Reels @rumahghu**.
 
 ---
 
@@ -17,7 +17,7 @@ Nabi Ibrahim berbicara dengan lembut dan menanyakan pendapat putranya. Lalu Nabi
 
 📖 QS. Ash-Shaffat: 102
 ▶️ Kisah lengkapnya ada di YouTube: Ghu Berkisah (link di bio)
-📸 Follow @ghuberkisah untuk kisah nabi berikutnya!
+📸 Follow @rumahghu untuk kisah nabi berikutnya!
 
 #KisahNabi #NabiIsmail #NabiIbrahim #KisahIslamiAnak #CeritaAnakMuslim #ParentingIslami #AnakSholeh
 
@@ -38,13 +38,13 @@ Rabbi hab lii minash shaalihiin
 
 Allah mengabulkan doa itu dan memberi kabar gembira dengan seorang anak yang sangat sabar (QS. Ash-Shaffat: 101). Yuk hafalkan bersama Ghu! 💛
 ▶️ Kisah lengkapnya ada di YouTube: Ghu Berkisah (link di bio)
-📸 Follow @ghuberkisah untuk kisah nabi berikutnya!
+📸 Follow @rumahghu untuk kisah nabi berikutnya!
 
 #DoaAnak #DoaAnakSaleh #KisahNabi #NabiIbrahim #HafalanDoa #AnakMuslim #KisahIslamiAnak
 
 ---
 
 ## Catatan unggah
-- **YouTube Shorts:** pilih *"Ya, dibuat untuk anak-anak"*. Di deskripsi tambahkan: "📸 Instagram: @ghuberkisah".
+- **YouTube Shorts:** pilih *"Ya, dibuat untuk anak-anak"*. Di deskripsi tambahkan: "📸 Instagram: @rumahghu".
 - **Instagram Reels:** batas durasi 3 menit; cover dari frame judul (`thumb_offset: 2000`).
 - Render ulang: `npx remotion render Short-ibrahim-ismail-1-anak-sabar` / `Short-ibrahim-ismail-2-doa`.

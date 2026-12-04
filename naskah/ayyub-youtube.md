@@ -58,7 +58,7 @@ Artinya: (Ya Tuhanku), sungguh, aku telah ditimpa penyakit, padahal Engkau Tuhan
 Para nabi tidak digambarkan wajah maupun tubuhnya. Tokoh-tokoh lain dalam kisah juga tidak digambar,
 cukup lewat kebun yang layu lalu bersemi, malam berbintang, mata air, rumah yang bercahaya, dan belalang emas.
 
-📸 Ikuti juga Instagram Ghu: @ghuberkisah
+📸 Ikuti juga Instagram Ghu: @rumahghu
 ▶️ YouTube: Ghu Berkisah
 
 #KisahNabi #NabiAyyub #KisahIslamiAnak #DoaAnak #CeritaAnakMuslim
