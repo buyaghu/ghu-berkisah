@@ -46,10 +46,10 @@ Akun:
 - YouTube: channel **Ghu Berkisah** di Composio (`youtube`); Instagram: **@rumahghu** di Composio (`instagram`).
   ID akun Composio ada di `produksi/akun.md` (repo privat). Selalu pilih akun secara eksplisit dan pastikan
   nama channel/akun benar sebelum upload.
-  - YouTube Ghu Berkisah = `youtube_repic-eking` (@rumahghu). **Bukan akun default** (default = channel lain),
+  - YouTube Ghu Berkisah = `youtube_repic-eking` (@GhuBerkisah). **Bukan akun default** (default = channel lain),
     jadi selalu isi `account`. Jangan pakai `proxy_execute` di workbench untuk YouTube karena tidak bisa memilih akun.
-  - Instagram @rumahghu = `instagram_feeler-oftly` (ID IG `29321620194112718`). Sejak 3 Des 2026 Buya mengganti
-    username @buyaaghu menjadi **@rumahghu**; akun ini kini khusus konten Ghu Berkisah (kisah nabi & sahabat nabi).
+  - Instagram @rumahghu = `instagram_feeler-oftly` (ID IG `29321620194112718`). Username: @buyaaghu → @ghuberkisah (3 Des 2026)
+    → **@rumahghu** (4 Des 2026). Isi: Reels Ghu Berkisah + seri Cerita Rumah (dikelola di PRJ-004 repo kantor).
     Akun lama `instagram_chiral-havage` dan `instagram_facade-arhar` sudah tidak ada. Jika akun tidak ditemukan, cari akun yang username-nya `rumahghu` (dulu `ghuberkisah`)
     lewat `COMPOSIO_MANAGE_CONNECTIONS` (list), lalu perbarui prosedur ini.
 - ElevenLabs: suara **Ghu** `ucmsMSAaGjMUJ5LRZJIt`, model `eleven_v4`.
