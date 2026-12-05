@@ -388,8 +388,8 @@
     "paket": 11,
     "kisah": "dawud",
     "judul": "Nabi Dawud & Jalut",
-    "status": "siap_rilis",
-    "catatan": "QS. Al-Baqarah: 246–251; QS. Saba': 10–11; QS. Shad: 18–19; QS. Al-Anbiya': 79–80; QS. An-Nisa': 163; HR. Bukhari 2072. Produksi 5 Des 2026: long 05:43, short1 1:25, short2 1:34.",
+    "status": "tayang_long",
+    "catatan": "STATUS TERBARU: 5 Des 2026 15.04 WIB (Claude, sesi Upload YouTube): long 'Kisah Nabi Dawud & Jalut | Kelompok Kecil yang Sabar | Ghu Berkisah' diunggah ke Ghu Berkisah (ID hKltx41FHKM, sha256 cocok) sebagai PRIVATE, kategori 27, judul/deskripsi/tag dari youtube-meta.json, madeForKids=true (terverifikasi API), tanpa thumbnail kustom (tidak ada file). publishAt tidak bisa diset lewat tool Composio; sesi ini menunggu sampai 16.30 WIB lalu mengubah ke Publik. Riwayat: QS. Al-Baqarah: 246–251; QS. Saba': 10–11; QS. Shad: 18–19; QS. Al-Anbiya': 79–80; QS. An-Nisa': 163; HR. Bukhari 2072. Produksi 5 Des 2026: long 05:43, short1 1:25, short2 1:34.",
     "tayang": {
       "long": "2026-12-05T16:30+07:00",
       "short1": "2026-12-06T16:30+07:00",
@@ -399,7 +399,9 @@
       "Short-dawud-1-besi",
       "Short-dawud-2-doa"
     ],
-    "youtube": {},
+    "youtube": {
+      "long": "hKltx41FHKM"
+    },
     "instagram": {},
     "rilis_dir": "rilis/2026-12-05"
   }
