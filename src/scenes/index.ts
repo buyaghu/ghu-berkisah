@@ -38,6 +38,7 @@ import {
 import { AyyubGardenScene, GoldLocustsScene, NightGardenScene, SpringScene } from "./AyyubScenes";
 import { EmptyBranchScene, GiftsScene, GlassPalaceScene, HudhudFlyScene, LetterScene, SabaScene, ThroneScene } from "./HudhudScenes";
 import { StormScene } from "./StormScene";
+import { BannersScene, IronScene, PalaceBannersScene, RiverScene, TasbihMountainsScene, ToysScene } from "./DawudScenes";
 import { SwallowScene } from "./SwallowScene";
 
 type VisualConfig = {
@@ -139,6 +140,21 @@ export const visuals: Record<VisualKey, VisualConfig> = {
   throneEmpty: { component: ThroneScene, avatar: true, captionsLeft: 330 },
   throneAppear: { component: ThroneScene, avatar: true, captionsLeft: 330 },
   glassPalace: { component: GlassPalaceScene, avatar: true, captionsLeft: 330 },
+  palaceBanners: { component: PalaceBannersScene, avatar: true, captionsLeft: 330 },
+  riverMarch: { component: RiverScene, avatar: true, captionsLeft: 330 },
+  river: { component: RiverScene, avatar: true, captionsLeft: 330 },
+  riverFew: { component: RiverScene, avatar: true, captionsLeft: 330 },
+  bannersFew: { component: BannersScene, avatar: true, captionsLeft: 330 },
+  bannersMany: { component: BannersScene, avatar: true, captionsLeft: 330 },
+  bannersClash: { component: BannersScene, avatar: true, captionsLeft: 330 },
+  bannersWin: { component: BannersScene, avatar: true, captionsLeft: 330 },
+  mountainsTasbih: { component: TasbihMountainsScene, avatar: true, captionsLeft: 330 },
+  birdsTasbih: { component: TasbihMountainsScene, avatar: true, captionsLeft: 330 },
+  ironGlow: { component: IronScene, avatar: true, captionsLeft: 330 },
+  ironSoft: { component: IronScene, avatar: true, captionsLeft: 330 },
+  armorRings: { component: IronScene, avatar: true, captionsLeft: 330 },
+  armor: { component: IronScene, avatar: true, captionsLeft: 330 },
+  toys: { component: ToysScene, avatar: true, captionsLeft: 330 },
   doa: { component: DoaScene, avatar: false, captionsLeft: null },
   shore: { component: ShoreScene, avatar: true, captionsLeft: 330 },
   return: { component: ReturnScene, avatar: true, captionsLeft: 330 },

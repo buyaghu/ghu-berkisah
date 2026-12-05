@@ -388,15 +388,19 @@
     "paket": 11,
     "kisah": "dawud",
     "judul": "Nabi Dawud & Jalut",
-    "status": "antri",
-    "catatan": "QS. Al-Baqarah: 249–251",
+    "status": "siap_rilis",
+    "catatan": "QS. Al-Baqarah: 246–251; QS. Saba': 10–11; QS. Shad: 18–19; QS. Al-Anbiya': 79–80; QS. An-Nisa': 163; HR. Bukhari 2072. Produksi 5 Des 2026: long 05:43, short1 1:25, short2 1:34.",
     "tayang": {
       "long": "2026-12-05T16:30+07:00",
       "short1": "2026-12-06T16:30+07:00",
       "short2": "2026-12-07T16:30+07:00"
     },
-    "shorts": [],
+    "shorts": [
+      "Short-dawud-1-besi",
+      "Short-dawud-2-doa"
+    ],
     "youtube": {},
-    "instagram": {}
+    "instagram": {},
+    "rilis_dir": "rilis/2026-12-05"
   }
 ]
