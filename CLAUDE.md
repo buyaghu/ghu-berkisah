@@ -30,6 +30,9 @@ Shorts, thumbnail, dan aset channel.
 
 - YouTube: **Ghu Berkisah** · Instagram: **@rumahghu** (`channelDefaults` di `src/ChannelArt.tsx`).
   Cantumkan keduanya di deskripsi video, caption, dan kartu penutup Shorts/Reels.
+- **Pengungkapan suara AI** (keputusan Buya 12 Des 2026, untuk video mulai paket 12): narasi Ghu memakai suara
+  kloning AI. Deskripsi YouTube (long & Shorts) dan caption Reels memuat baris `🎙️ Narasi menggunakan suara AI.`
+  tepat sebelum baris "📸 Instagram: @rumahghu"/tagar. Video lama tidak diubah.
 
 ## Privasi Ghu
 
