@@ -56,7 +56,9 @@ Akun:
 
 ## 1. Sesi Produksi (Sabtu & Rabu ±11.53)
 
-1. Pilih paket pertama berstatus `antri`/`naskah_ada`. Jika tidak ada (semua sudah diproduksi), laporkan dan selesai.
+1. Pilih paket pertama berstatus `antri`/`naskah_ada`. Jika tidak ada (semua sudah diproduksi), jalankan **eskalasi**
+   (bagian 3) lalu selesai. Sebelum menulis naskah, baca juga butir *action plan* Ghu Berkisah di notulen rapat
+   terbaru (bagian 3) dan kerjakan yang menjadi bagian sesi produksi.
 2. **Naskah** (`src/stories/<kisah>.ts`) bila belum ada: ikuti `CLAUDE.md` (hanya Al-Qur'an & hadits shahih,
    `sumber` tiap scene, `sources`, pembuka baku `pembuka()`, hikmah, doa jika ada, tebak-tebakan, penutup).
    Durasi 5–8 menit (±650–750 kata). **Tidak menggambar nabi/rasul, sahabat, malaikat, manusia, jin.**
@@ -85,6 +87,8 @@ Akun:
 
 1. Persiapan (langkah 0), lalu cari video yang `tayang`-nya jatuh tempo hari ini (long/short1/short2).
 2. **Status `perlu_cek`: jangan diunggah.** Laporkan ke Kakak.
+   **Susulan / jadwal ulang:** sebelum mengunggah video yang jadwalnya digeser (catatan menyebut "jadwal ulang"),
+   cek 10 unggahan terakhir channel. Jika judul yang sama sudah ada, catat ID-nya di `antrian.json` dan **jangan unggah ulang**.
 3. **Upload YouTube (15.01)**: ambil file dari `rilis_dir` repo privat ke workbench (pecahan blob GitHub, cocokkan sha256),
    `upload_local_file` → `YOUTUBE_MULTIPART_UPLOAD_VIDEO` (`privacyStatus: "private"`, `categoryId: "27"`, judul/deskripsi/tag
    dari `youtube-meta.json`), set `publishAt` 16.30 WIB, lalu "dibuat untuk anak":
@@ -108,3 +112,25 @@ Akun:
 - Jika YouTube menjawab `quotaExceeded` / `Video Uploads per day` (kuota harian aplikasi Composio bersama, reset
   ±15.00 WIB), jangan mengulang terus: simpan `s3key` di `/home/user/rilis/<tgl>/s3.json`, laporkan ke Kakak,
   dan jadwalkan percobaan ulang (`send_later`) sekitar 15.05 WIB.
+
+## 3. Penjagaan antrian, eskalasi, dan butir rapat (keputusan Buya, 12 Des 2026)
+
+Latar: antrian habis setelah Paket 11 (5 Des) tanpa ada yang mengisi, Shorts Dawud 6–7 Des tidak tercatat, dan
+peringatan hanya masuk "kabar" sehingga baru diketahui Buya 12 Des. Aturan berikut berlaku untuk semua sesi.
+
+1. **Pemilik antrian = sesi produksi** (Bima). Setiap sesi produksi, setelah memilih paket, hitung paket berstatus
+   `antri`/`naskah_ada` yang tersisa **sesudah** paket hari ini. Jika **≤ 2**, tambahkan paket baru sampai tersisa
+   **6**: pilih kisah nabi yang belum ada di antrian, hanya dengan dalil Al-Qur'an/hadits shahih yang jelas dan layak
+   untuk anak; isi `catatan` dengan rujukan ayat. Jadwal: long Sabtu & Rabu 16.30, short1 H+1, short2 H+2.
+   Jangan memilih kisah yang meragukan dalilnya; lebih baik sedikit paket daripada salah.
+2. **Eskalasi** (antrian kosong, video jatuh tempo tidak ada/tidak tercatat, status tertinggal dari jadwal lebih dari
+   1 hari, atau kendala yang butuh Buya): jangan hanya menulis kabar. Wajib (a) **PushNotification** ke Buya dan
+   (b) chip `jenis: "perlu"` di `papan/utama` kantor virtual (lihat `kantor-virtual-status.md` repo kantor).
+   Hapus chip itu saat masalahnya selesai.
+3. **Shorts yang terlewat**: sesi upload/Reels yang menemukan short1/short2 lewat jadwal tanpa ID/permalink
+   wajib eskalasi (butir 2). Sesi produksi berikutnya menjadwal ulang ke slot kosong terdekat (bukan menimpa slot
+   paket lain), menulis "jadwal ulang" di `catatan`, dan sesi upload mengikuti aturan susulan di bagian 2.
+4. **Butir rapat**: sesi produksi dan sesi upload membaca tabel *Action plan* di notulen rapat Senin terbaru
+   (`rapat/<YYYY-WW>.md`, repo `buyaghu/kantor-ai-digital`). Butir berlabel Ghu Berkisah yang sesuai tugas sesi itu
+   dikerjakan dan buktinya ditulis di kabar kantor (`... (butir rapat N)`). Butir yang tidak bisa dikerjakan
+   sesi mana pun → eskalasi.
