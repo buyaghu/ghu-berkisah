@@ -70,7 +70,8 @@ Akun:
 5. **Shorts**: tambahkan 2 Shorts di `src/shorts.ts` (bagian paling menarik + bagian doa/hikmah),
    buat VO pembuka Shorts (`public/voiceover/shorts/manifest.json`). VO penutup `short-outro` dipakai ulang.
    Tulis `naskah/<kisah>-youtube.md` dan `naskah/<kisah>-shorts.md` (judul, deskripsi + timestamp, sumber,
-   tag, caption IG, "📸 Instagram: @rumahghu").
+   tag, caption IG, "📸 Instagram: @rumahghu"). Deskripsi long, deskripsi Shorts, dan caption IG wajib memuat
+   baris `🎙️ Narasi menggunakan suara AI.` sebelum baris Instagram/tagar (sama di `youtube-meta.json`).
 6. **Render**: video panjang `Kisah-<kisah>` dan kedua Shorts, lalu normalisasi suara:
    `ffmpeg -i in.mp4 -c:v copy -af loudnorm=I=-14:TP=-1.5:LRA=11 -ar 48000 -c:a aac -b:a 192k out.mp4`.
    Video panjang harus **< 95 MB** (batas GitHub); jika lebih, encode ulang
