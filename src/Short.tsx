@@ -21,7 +21,7 @@ import { StarsArt } from "./scenes/YusufScenes";
 import { SceneSfx } from "./Episode";
 import type { EpisodeData } from "./lib/metadata";
 import { usePhraseFrame, VoiceProvider, type SceneVoice } from "./lib/voice";
-import { SHORT_OUTRO_ID, shortIntroId, type ShortDef } from "./shorts";
+import { shortIntroId, shortOutro, type ShortDef } from "./shorts";
 import { bodyFont, colors, LEAD_IN, titleFont, TRANSITION_FRAMES } from "./theme";
 import type { Scene, Story } from "./types";
 
@@ -240,7 +240,8 @@ const CallToAction: React.FC<{
   channelName: string;
   instagram: string;
   available: string[];
-}> = ({ story, channelName, instagram, available }) => {
+  cta?: string;
+}> = ({ story, channelName, instagram, available, cta }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const pop = (d: number) => spring({ frame: frame - d, fps, config: { damping: 10 } });
@@ -284,7 +285,7 @@ const CallToAction: React.FC<{
           opacity: interpolate(frame, [20, 35], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }),
         }}
       >
-        Yuk, tonton & ikuti!
+        {cta ?? "Yuk, tonton & ikuti!"}
       </div>
       {/* Akun Instagram resmi */}
       <div
@@ -331,6 +332,7 @@ const CallToAction: React.FC<{
 export const Short: React.FC<ShortProps> = ({ story, short, data, channelName, instagram, sfxVolume }) => {
   if (!data) return null;
   const introId = shortIntroId(short);
+  const outroId = shortOutro(short).id;
   const scenes = short.sceneIds.map((id) => {
     const scene = story.scenes.find((s) => s.id === id);
     if (!scene) throw new Error(`Scene ${id} tidak ada di kisah ${story.id}`);
@@ -359,15 +361,16 @@ export const Short: React.FC<ShortProps> = ({ story, short, data, channelName, i
             timing={linearTiming({ durationInFrames: TRANSITION_FRAMES })}
           />,
         ])}
-        <TransitionSeries.Sequence name="Ajakan & penutup" durationInFrames={data.sceneFrames[SHORT_OUTRO_ID]}>
-          <VoiceProvider voice={data.voices[SHORT_OUTRO_ID]}>
+        <TransitionSeries.Sequence name="Ajakan & penutup" durationInFrames={data.sceneFrames[outroId]}>
+          <VoiceProvider voice={data.voices[outroId]}>
             <CallToAction
               story={story}
               channelName={channelName}
               instagram={instagram}
               available={data.availableSfx}
+              cta={short.outro ? "Yuk, ucapkan Subhanallah!" : undefined}
             />
-            <VoiceAudio voice={data.voices[SHORT_OUTRO_ID]} />
+            <VoiceAudio voice={data.voices[outroId]} />
           </VoiceProvider>
         </TransitionSeries.Sequence>
       </TransitionSeries>

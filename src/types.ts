@@ -94,6 +94,16 @@ export type Story = {
 
 export type VisualKey =
   | "intro"
+  | "workshop"
+  | "mihrab"
+  | "mihrabRezeki"
+  | "mihrabNight"
+  | "mihrabLight"
+  | "starsLamp"
+  | "nameStar"
+  | "threeNights"
+  | "dawnDusk"
+  | "scrollLight"
   | "kingdom"
   | "birds"
   | "road"

@@ -40,6 +40,7 @@ import { EmptyBranchScene, GiftsScene, GlassPalaceScene, HudhudFlyScene, LetterS
 import { StormScene } from "./StormScene";
 import { BannersScene, IronScene, PalaceBannersScene, RiverScene, TasbihMountainsScene, ToysScene } from "./DawudScenes";
 import { SwallowScene } from "./SwallowScene";
+import { DawnDuskScene, MihrabScene, NameStarScene, ScrollLightScene, StarsLampScene, ThreeNightsScene, WorkshopScene } from "./ZakariyaScenes";
 
 type VisualConfig = {
   component: React.FC<SceneProps>;
@@ -155,6 +156,16 @@ export const visuals: Record<VisualKey, VisualConfig> = {
   armorRings: { component: IronScene, avatar: true, captionsLeft: 330 },
   armor: { component: IronScene, avatar: true, captionsLeft: 330 },
   toys: { component: ToysScene, avatar: true, captionsLeft: 330 },
+  workshop: { component: WorkshopScene, avatar: true, captionsLeft: 330 },
+  mihrab: { component: MihrabScene, avatar: true, captionsLeft: 330 },
+  mihrabRezeki: { component: MihrabScene, avatar: true, captionsLeft: 330 },
+  mihrabNight: { component: MihrabScene, avatar: true, captionsLeft: 330 },
+  mihrabLight: { component: MihrabScene, avatar: true, captionsLeft: 330 },
+  starsLamp: { component: StarsLampScene, avatar: true, captionsLeft: 330 },
+  nameStar: { component: NameStarScene, avatar: true, captionsLeft: 330 },
+  threeNights: { component: ThreeNightsScene, avatar: true, captionsLeft: 330 },
+  dawnDusk: { component: DawnDuskScene, avatar: true, captionsLeft: 330 },
+  scrollLight: { component: ScrollLightScene, avatar: true, captionsLeft: 330 },
   doa: { component: DoaScene, avatar: false, captionsLeft: null },
   shore: { component: ShoreScene, avatar: true, captionsLeft: 330 },
   return: { component: ReturnScene, avatar: true, captionsLeft: 330 },

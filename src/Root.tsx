@@ -6,10 +6,9 @@ import { Episode, type EpisodeProps } from "./Episode";
 import { WalkDemo } from "./WalkDemo";
 import { Short, shortDefaults, type ShortProps } from "./Short";
 import {
-  SHORT_OUTRO_ID,
-  SHORT_OUTRO_TEXT,
   shortIntroId,
   shortIntroText,
+  shortOutro,
   shorts,
 } from "./shorts";
 import { loadEpisodeData, loadExtraVoices, totalFrames } from "./lib/metadata";
@@ -31,14 +30,14 @@ const calculateShortMetadata: CalculateMetadataFunction<ShortProps> = async ({ p
   // VO pembuka (khusus Shorts ini) & penutup (dipakai bersama semua Shorts)
   const extra = await loadExtraVoices("voiceover/shorts/manifest.json", [
     { id: shortIntroId(props.short), text: shortIntroText(props.short) },
-    { id: SHORT_OUTRO_ID, text: SHORT_OUTRO_TEXT },
+    shortOutro(props.short),
   ]);
   const data = {
     ...episode,
     voices: { ...episode.voices, ...extra.voices },
     sceneFrames: { ...episode.sceneFrames, ...extra.sceneFrames },
   };
-  const ids = [shortIntroId(props.short), ...props.short.sceneIds, SHORT_OUTRO_ID];
+  const ids = [shortIntroId(props.short), ...props.short.sceneIds, shortOutro(props.short).id];
   const frames = ids.reduce((sum, id) => sum + data.sceneFrames[id], 0);
   return {
     durationInFrames: frames - TRANSITION_FRAMES * (ids.length - 1),

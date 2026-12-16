@@ -11,6 +11,8 @@ export type ShortDef = {
   // Melengkapi kalimat pembuka: "Kali ini, saya ingin berkisah tentang …"
   introTopic: string;
   sceneIds: string[];
+  // Penutup khusus (mis. CTA amal untuk anak, rapat W51). Tanpa ini dipakai VO penutup bersama.
+  outro?: { id: string; text: string };
 };
 
 export const shorts: ShortDef[] = [
@@ -190,6 +192,24 @@ export const shorts: ShortDef[] = [
     introTopic: "doa minta kesabaran, dari kisah Nabi Dawud 'alaihissalam dan Jalut",
     sceneIds: ["04-sedikit", "05-doa"],
   },
+  {
+    id: "Short-zakariya-1-kabar",
+    storyId: "zakariya",
+    title: "Doa Saat Sudah Sangat Tua, Dikabulkan?",
+    art: "stars",
+    introTopic: "kabar gembira untuk Nabi Zakariya 'alaihissalam, yang berdoa walaupun sudah sangat tua",
+    sceneIds: ["06-kabar", "07-mudah"],
+    outro: { id: "short-outro-amal", text: "" },
+  },
+  {
+    id: "Short-zakariya-2-doa",
+    storyId: "zakariya",
+    title: "Doa Apa yang Dibaca dengan Suara Lembut?",
+    art: "doa",
+    introTopic: "doa Nabi Zakariya 'alaihissalam, doa yang dibaca dengan suara lembut",
+    sceneIds: ["04-berdoa", "05-doa"],
+    outro: { id: "short-outro-amal", text: "" },
+  },
 ];
 
 export const shortIntroId = (short: ShortDef) => `${short.id}-intro`;
@@ -201,3 +221,11 @@ export const SHORT_OUTRO_TEXT =
   "Jangan lupa follow akun aku ini, dan subscribe juga channel aku, " +
   "serta jangan lupa nonton video full-nya juga, ya. " +
   "Sampai jumpa lagi teman-teman, ilal liqo!";
+
+// Penutup Shorts dengan CTA amal (bukan ajakan follow/klik), keputusan rapat 2026-51 untuk audiens anak.
+export const SHORT_OUTRO_AMAL_ID = "short-outro-amal";
+export const SHORT_OUTRO_AMAL_TEXT =
+  "Yuk, ucapkan subhanallah bersama Ghu! Subhanallah! " + "Sampai jumpa lagi teman-teman, ilal liqo!";
+
+export const shortOutro = (short: ShortDef) =>
+  short.outro ? { id: short.outro.id, text: short.outro.text || SHORT_OUTRO_AMAL_TEXT } : { id: SHORT_OUTRO_ID, text: SHORT_OUTRO_TEXT };
