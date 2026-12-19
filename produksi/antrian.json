@@ -472,8 +472,8 @@
     "paket": 13,
     "kisah": "syuaib",
     "judul": "Nabi Syu'aib & Timbangan yang Jujur",
-    "status": "siap_rilis",
-    "catatan": "STATUS TERBARU: 19 Des 2026 12.25 WIB (Claude, sesi Produksi): long 'Kisah Nabi Syu'aib | Timbangan yang Jujur | Ghu Berkisah' 05:59, short1 'Timbangannya Curang? Kok Bisa?' (03-curang, 04-seruan, 1:20), short2 'Ucapan Apa yang Membuat Hati Tenang?' (07-perbaikan, 08-doa, 1:23) dirender & disimpan di repo privat rilis/2026-12-19/ (sha256.txt, parts/, youtube-meta.json). Belum diunggah; dikerjakan tugas 'Upload YouTube harian' 15.01. Dalil: QS. Hud: 84–95; Al-A'raf: 85, 88, 91; Asy-Syu'ara: 176–177, 181–183; Al-Muthaffifin: 1–3 hanya sebagai pesan umum. Madyan = Ashhabul Aikah disebut sebagai perbedaan pendapat ulama tafsir. Tidak dipakai: Syu'aib buta, khathibul anbiya', mertua Musa, rincian api hari naungan. Azab hanya lewat suara gemuruh/gempa & kota sepi, tanpa jasad; tidak ada manusia/nabi yang digambar. Masukan rapat 2026-51 diterapkan (hook pertanyaan, CTA amal Shorts, penutup 'ceritakan ke Ayah/Bunda', CTA orang tua hanya di deskripsi). Narasi suara AI dicantumkan. VO ElevenLabs eleven_v4 ±2.593 kredit + Scribe ±2.460 kredit. Cek: lafal 'Wa maa taufiiqii illaa billaah', 'Syu'aib', 'Ashhabul Aikah'. Riwayat: QC Ratri 12 Des: OK dengan catatan. QS. Hud: 84–95; Al-A'raf: 85–93; Asy-Syu'ara: 176–191. Al-Muthaffifin 1–3 hanya sebagai hikmah (ayat umum). Madyan = Ashhabul Aikah? sebut sebagai perbedaan pendapat ulama tafsir. Hikmah: Hud 88. HINDARI: Syu'aib buta, gelar khathibul anbiya', Syu'aib mertua Musa, rincian api 'hari naungan'. Visual: lapak, timbangan, takaran, koin, tanpa manusia.",
+    "status": "tayang_long",
+    "catatan": "STATUS TERBARU: 19 Des 2026 15.05 WIB (Claude, sesi Upload YouTube): long 'Kisah Nabi Syu'aib | Timbangan yang Jujur | Ghu Berkisah' diunggah ke Ghu Berkisah (ID 7z_1YLebu-E, sha256 cocok; cek duplikat 10 unggahan terakhir: belum ada) sebagai PRIVATE, kategori 27, madeForKids=true (terverifikasi API), judul/deskripsi/tag dari youtube-meta.json, tanpa thumbnail kustom (tidak ada file). publishAt tidak bisa diset (YOUTUBE_UPDATE_VIDEO tanpa field itu; proxy memakai akun default lain); sesi ini mengubah ke Publik pukul 16.30 WIB. Riwayat: STATUS TERBARU: 19 Des 2026 12.25 WIB (Claude, sesi Produksi): long 'Kisah Nabi Syu'aib | Timbangan yang Jujur | Ghu Berkisah' 05:59, short1 'Timbangannya Curang? Kok Bisa?' (03-curang, 04-seruan, 1:20), short2 'Ucapan Apa yang Membuat Hati Tenang?' (07-perbaikan, 08-doa, 1:23) dirender & disimpan di repo privat rilis/2026-12-19/ (sha256.txt, parts/, youtube-meta.json). Belum diunggah; dikerjakan tugas 'Upload YouTube harian' 15.01. Dalil: QS. Hud: 84–95; Al-A'raf: 85, 88, 91; Asy-Syu'ara: 176–177, 181–183; Al-Muthaffifin: 1–3 hanya sebagai pesan umum. Madyan = Ashhabul Aikah disebut sebagai perbedaan pendapat ulama tafsir. Tidak dipakai: Syu'aib buta, khathibul anbiya', mertua Musa, rincian api hari naungan. Azab hanya lewat suara gemuruh/gempa & kota sepi, tanpa jasad; tidak ada manusia/nabi yang digambar. Masukan rapat 2026-51 diterapkan (hook pertanyaan, CTA amal Shorts, penutup 'ceritakan ke Ayah/Bunda', CTA orang tua hanya di deskripsi). Narasi suara AI dicantumkan. VO ElevenLabs eleven_v4 ±2.593 kredit + Scribe ±2.460 kredit. Cek: lafal 'Wa maa taufiiqii illaa billaah', 'Syu'aib', 'Ashhabul Aikah'. Riwayat: QC Ratri 12 Des: OK dengan catatan. QS. Hud: 84–95; Al-A'raf: 85–93; Asy-Syu'ara: 176–191. Al-Muthaffifin 1–3 hanya sebagai hikmah (ayat umum). Madyan = Ashhabul Aikah? sebut sebagai perbedaan pendapat ulama tafsir. Hikmah: Hud 88. HINDARI: Syu'aib buta, gelar khathibul anbiya', Syu'aib mertua Musa, rincian api 'hari naungan'. Visual: lapak, timbangan, takaran, koin, tanpa manusia.",
     "tayang": {
       "long": "2026-12-19T16:30+07:00",
       "short1": "2026-12-20T16:30+07:00",
@@ -483,7 +483,9 @@
       "Short-syuaib-1-timbangan",
       "Short-syuaib-2-tawakal"
     ],
-    "youtube": {},
+    "youtube": {
+      "long": "7z_1YLebu-E"
+    },
     "instagram": {},
     "rilis_dir": "rilis/2026-12-19"
   },
