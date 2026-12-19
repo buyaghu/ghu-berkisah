@@ -41,6 +41,7 @@ import { StormScene } from "./StormScene";
 import { BannersScene, IronScene, PalaceBannersScene, RiverScene, TasbihMountainsScene, ToysScene } from "./DawudScenes";
 import { SwallowScene } from "./SwallowScene";
 import { DawnDuskScene, MihrabScene, NameStarScene, ScrollLightScene, StarsLampScene, ThreeNightsScene, WorkshopScene } from "./ZakariyaScenes";
+import { AikahScene, CityQuietScene, CoinsScene, DoorLightScene, MadyanScene, MarketScene, MeasureScene, QuakeScene, ScaleScene, ShareCakeScene, SkyCloudScene } from "./SyuaibScenes";
 
 type VisualConfig = {
   component: React.FC<SceneProps>;
@@ -166,6 +167,20 @@ export const visuals: Record<VisualKey, VisualConfig> = {
   threeNights: { component: ThreeNightsScene, avatar: true, captionsLeft: 330 },
   dawnDusk: { component: DawnDuskScene, avatar: true, captionsLeft: 330 },
   scrollLight: { component: ScrollLightScene, avatar: true, captionsLeft: 330 },
+  madyan: { component: MadyanScene, avatar: true, captionsLeft: 330 },
+  market: { component: MarketScene, avatar: true, captionsLeft: 330 },
+  marketDusk: { component: MarketScene, avatar: true, captionsLeft: 330 },
+  aikah: { component: AikahScene, avatar: true, captionsLeft: 330 },
+  scaleCheat: { component: ScaleScene, avatar: true, captionsLeft: 330 },
+  scaleFair: { component: ScaleScene, avatar: true, captionsLeft: 330 },
+  measureCheat: { component: MeasureScene, avatar: true, captionsLeft: 330 },
+  measureFair: { component: MeasureScene, avatar: true, captionsLeft: 330 },
+  coins: { component: CoinsScene, avatar: true, captionsLeft: 330 },
+  doorLight: { component: DoorLightScene, avatar: true, captionsLeft: 330 },
+  skyCloud: { component: SkyCloudScene, avatar: true, captionsLeft: 330 },
+  quake: { component: QuakeScene, avatar: true, captionsLeft: 330 },
+  cityQuiet: { component: CityQuietScene, avatar: true, captionsLeft: 330 },
+  shareCake: { component: ShareCakeScene, avatar: true, captionsLeft: 330 },
   doa: { component: DoaScene, avatar: false, captionsLeft: null },
   shore: { component: ShoreScene, avatar: true, captionsLeft: 330 },
   return: { component: ReturnScene, avatar: true, captionsLeft: 330 },

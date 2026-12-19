@@ -210,6 +210,24 @@ export const shorts: ShortDef[] = [
     sceneIds: ["04-berdoa", "05-doa"],
     outro: { id: "short-outro-amal", text: "" },
   },
+  {
+    id: "Short-syuaib-1-timbangan",
+    storyId: "syuaib",
+    title: "Timbangannya Curang?",
+    art: "doa",
+    introTopic: "timbangan yang curang di negeri Madyan, dan nasihat Nabi Syu'aib 'alaihissalam",
+    sceneIds: ["03-curang", "04-seruan"],
+    outro: { id: "short-outro-amal", text: "" },
+  },
+  {
+    id: "Short-syuaib-2-tawakal",
+    storyId: "syuaib",
+    title: "Ucapan Penenang Hati?",
+    art: "doa",
+    introTopic: "ucapan Nabi Syu'aib 'alaihissalam, kalimat tawakal yang indah untuk dihafalkan",
+    sceneIds: ["07-perbaikan", "08-doa"],
+    outro: { id: "short-outro-amal", text: "" },
+  },
 ];
 
 export const shortIntroId = (short: ShortDef) => `${short.id}-intro`;

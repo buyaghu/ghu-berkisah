@@ -18,6 +18,7 @@ import { clamp, type SceneProps } from "./common";
 import { BigFire } from "./IbrahimScenes";
 import { Ram } from "./IsmailScenes";
 import { StarsArt } from "./YusufScenes";
+import { ScaleArt } from "./SyuaibScenes";
 import { StompArt } from "./AyyubScenes";
 import { HudhudArt } from "./HudhudScenes";
 
@@ -236,6 +237,10 @@ export const IntroScene: React.FC<SceneProps> = ({ story }) => {
           ) : hook.art === "sea" ? (
             <div style={{ position: "absolute", left: 300, top: 420 }}>
               <SplitSeaArt />
+            </div>
+          ) : hook.art === "scale" ? (
+            <div style={{ position: "absolute", left: 330, top: 420 }}>
+              <ScaleArt />
             </div>
           ) : hook.art === "stars" ? (
             <div style={{ position: "absolute", left: 330, top: 420 }}>
