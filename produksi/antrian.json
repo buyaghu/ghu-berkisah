@@ -487,7 +487,15 @@
       "long": "7z_1YLebu-E",
       "short1": "akDJZGnHrys"
     },
-    "instagram": {},
+    "instagram": {
+      "short1": {
+        "media_id": "18477930451184970",
+        "permalink": "https://www.instagram.com/reel/DhKlc4JhnKW/",
+        "waktu_tayang": "2026-12-20T16:31:04+07:00",
+        "akun_composio": "instagram_feeler-oftly",
+        "catatan": "username rumahghu dicek, 5 media terakhir tanpa Reels Syu'aib, sha256 short-1.mp4 cocok, caption dari naskah apa adanya"
+      }
+    },
     "rilis_dir": "rilis/2026-12-19",
     "youtube_status": {
       "short1": "public, madeForKids=true (cek API 20 Des 2026 16.30 WIB)"
