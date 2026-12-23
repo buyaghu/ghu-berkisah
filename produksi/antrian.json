@@ -514,16 +514,20 @@
     "paket": 14,
     "kisah": "musa-bayi",
     "judul": "Nabi Musa Kecil & Sungai",
-    "status": "antri",
-    "catatan": "QC Ratri 12 Des: OK dengan catatan. QS. Al-Qashash: 7–13 (konteks ayat 4 disebut halus, tanpa visual); Thaha: 37–40. Nama Asiyah boleh (HR. Bukhari). Hikmah: 'jangan takut & jangan bersedih' (Qashash 7), janji Allah benar (Qashash 13). HINDARI: nama ibu/saudari, putri Fir'aun sembuh kusta, menarik janggut Fir'aun, ujian bara & kurma. Visual: peti SELALU tertutup; sungai, istana, burung; tanpa ibu/saudari/Fir'aun/istrinya.",
+    "status": "siap_rilis",
+    "catatan": "STATUS TERBARU: 23 Des 2026 12.30 WIB (Claude, sesi Produksi): long 'Kisah Nabi Musa Kecil | Peti di Sungai | Ghu Berkisah' 05:58, short1 'Bayi di Sungai, Siapa yang Menjaganya?' (03-ilham, 04-peti, 1:39), short2 'Janji Siapa yang Selalu Benar?' (08-kembali, 09-ayat, 1:22) dirender & disimpan di repo privat rilis/2026-12-23/ (sha256.txt, parts/, youtube-meta.json). Belum diunggah; dikerjakan tugas 'Upload YouTube harian' 15.01. Dalil: QS. Al-Qashash: 4, 7–13; Thaha: 37–40; At-Tahrim: 11; HR. Bukhari 3411 & Muslim 2431 (nama Asiyah). Ayat dicocokkan ke Quran.com (terjemahan Kemenag), hadits ke basis data hadits daring. QC Ratri 23 Des: lolos setelah perbaikan, semua butir wajib diterapkan. Belum dicek ustadz/ustadzah. Peti selalu tertutup; tidak ada nabi/manusia yang digambar. Ada pesan 'jangan ditiru' di long dan penutup Shorts 1. Masukan rapat 2026-52 diterapkan (hook pertanyaan, CTA amal Shorts, penutup 'ceritakan lagi ke Ayah/Bunda', CTA orang tua hanya di deskripsi/caption); thumbnail kustom menunggu keputusan Buya. Narasi suara AI dicantumkan. VO ElevenLabs eleven_v4 ±2.639 kredit + Scribe ±2.605 kredit. Sisa antrean: 3 paket (15–17). Cek: lafal 'Anna wa'dallaahi haqq'. Riwayat: QC Ratri 12 Des: OK dengan catatan. QS. Al-Qashash: 7–13 (konteks ayat 4 disebut halus, tanpa visual); Thaha: 37–40. Nama Asiyah boleh (HR. Bukhari). Hikmah: 'jangan takut & jangan bersedih' (Qashash 7), janji Allah benar (Qashash 13). HINDARI: nama ibu/saudari, putri Fir'aun sembuh kusta, menarik janggut Fir'aun, ujian bara & kurma. Visual: peti SELALU tertutup; sungai, istana, burung; tanpa ibu/saudari/Fir'aun/istrinya.",
     "tayang": {
       "long": "2026-12-23T16:30+07:00",
       "short1": "2026-12-24T16:30+07:00",
       "short2": "2026-12-25T16:30+07:00"
     },
-    "shorts": [],
+    "shorts": [
+      "Short-musa-bayi-1-peti",
+      "Short-musa-bayi-2-janji"
+    ],
     "youtube": {},
-    "instagram": {}
+    "instagram": {},
+    "rilis_dir": "rilis/2026-12-23"
   },
   {
     "paket": 15,
