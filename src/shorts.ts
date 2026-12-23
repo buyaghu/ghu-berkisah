@@ -7,7 +7,7 @@ export type ShortDef = {
   storyId: string;
   title: string;
   // Ilustrasi di layar judul
-  art: "ants" | "doa" | "stars";
+  art: "ants" | "doa" | "stars" | "chest";
   // Melengkapi kalimat pembuka: "Kali ini, saya ingin berkisah tentang …"
   introTopic: string;
   sceneIds: string[];
@@ -226,6 +226,30 @@ export const shorts: ShortDef[] = [
     art: "doa",
     introTopic: "ucapan Nabi Syu'aib 'alaihissalam, kalimat tawakal yang indah untuk dihafalkan",
     sceneIds: ["07-perbaikan", "08-doa"],
+    outro: { id: "short-outro-amal", text: "" },
+  },
+  {
+    id: "Short-musa-bayi-1-peti",
+    storyId: "musa-bayi",
+    title: "Siapa Penjaga Bayi Itu?",
+    art: "chest",
+    introTopic: "bayi di dalam peti yang terapung di sungai, dari kisah Nabi Musa 'alaihissalam",
+    sceneIds: ["03-ilham", "04-peti"],
+    // Penutup khusus: pesan keselamatan (jangan ditiru) + akhir kisah
+    outro: {
+      id: "short-outro-musa-bayi-1",
+      text:
+        "Bayi itu selamat, dan kembali kepada ibunya. Ingat ya, ini ilham khusus dari Allah, jangan ditiru! " +
+        "Yuk, ucapkan subhanallah bersama Ghu! Subhanallah! Sampai jumpa lagi teman-teman, ilal liqo!",
+    },
+  },
+  {
+    id: "Short-musa-bayi-2-janji",
+    storyId: "musa-bayi",
+    title: "Janji Siapa yang Benar?",
+    art: "stars",
+    introTopic: "janji Allah yang selalu benar, dari kisah Nabi Musa 'alaihissalam, yang saat bayi dihanyutkan di sungai lalu selamat",
+    sceneIds: ["08-kembali", "09-ayat"],
     outro: { id: "short-outro-amal", text: "" },
   },
 ];

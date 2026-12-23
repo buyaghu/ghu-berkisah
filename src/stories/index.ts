@@ -12,6 +12,7 @@ import { sulaimanHudhud } from "./sulaiman-hudhud";
 import { dawud } from "./dawud";
 import { zakariya } from "./zakariya";
 import { syuaib } from "./syuaib";
+import { musaBayi } from "./musa-bayi";
 
 // Urutan = urutan di Remotion Studio. Tambahkan kisah berikutnya di sini.
-export const stories: Story[] = [sulaiman, yunus, nuh, ibrahimApi, ibrahimIsmail, musaLaut, musaKhidir, yusuf, ayyub, sulaimanHudhud, dawud, zakariya, syuaib];
+export const stories: Story[] = [sulaiman, yunus, nuh, ibrahimApi, ibrahimIsmail, musaLaut, musaKhidir, yusuf, ayyub, sulaimanHudhud, dawud, zakariya, syuaib, musaBayi];

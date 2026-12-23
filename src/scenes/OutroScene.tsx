@@ -46,7 +46,7 @@ export const OutroScene: React.FC<SceneProps> = ({
           opacity: interpolate(frame, [0, 20], [0, 1], clamp),
         }}
       >
-        <div style={{ fontSize: 60, color: story.accent, fontWeight: 600 }}>Yuk, hafalkan doanya!</div>
+        <div style={{ fontSize: 60, color: story.accent, fontWeight: 600 }}>{doa?.ajakan ?? "Yuk, hafalkan doanya!"}</div>
         {doa && (
           <div style={{ fontSize: longDoa ? 34 : 46, lineHeight: 1.3, color: colors.ink, marginTop: 14 }}>
             {doa.latin}

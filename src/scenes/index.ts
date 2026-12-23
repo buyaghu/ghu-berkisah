@@ -42,6 +42,7 @@ import { BannersScene, IronScene, PalaceBannersScene, RiverScene, TasbihMountain
 import { SwallowScene } from "./SwallowScene";
 import { DawnDuskScene, MihrabScene, NameStarScene, ScrollLightScene, StarsLampScene, ThreeNightsScene, WorkshopScene } from "./ZakariyaScenes";
 import { AikahScene, CityQuietScene, CoinsScene, DoorLightScene, MadyanScene, MarketScene, MeasureScene, QuakeScene, ScaleScene, ShareCakeScene, SkyCloudScene } from "./SyuaibScenes";
+import { BankStepsScene, ChestPalaceScene, ChestReedsScene, ChestRiverScene, NestCareScene, PalaceGardenScene, RiverDawnScene, RiverHomeScene } from "./MusaBayiScenes";
 
 type VisualConfig = {
   component: React.FC<SceneProps>;
@@ -181,6 +182,18 @@ export const visuals: Record<VisualKey, VisualConfig> = {
   quake: { component: QuakeScene, avatar: true, captionsLeft: 330 },
   cityQuiet: { component: CityQuietScene, avatar: true, captionsLeft: 330 },
   shareCake: { component: ShareCakeScene, avatar: true, captionsLeft: 330 },
+  riverHome: { component: RiverHomeScene, avatar: true, captionsLeft: 330 },
+  riverHomeNight: { component: RiverHomeScene, avatar: true, captionsLeft: 330 },
+  homeReturn: { component: RiverHomeScene, avatar: true, captionsLeft: 330 },
+  nestCare: { component: NestCareScene, avatar: true, captionsLeft: 330 },
+  chestReeds: { component: ChestReedsScene, avatar: true, captionsLeft: 330 },
+  chestRiver: { component: ChestRiverScene, avatar: true, captionsLeft: 330 },
+  chestRiverNight: { component: ChestRiverScene, avatar: true, captionsLeft: 330 },
+  chestPalace: { component: ChestPalaceScene, avatar: true, captionsLeft: 330 },
+  palaceGarden: { component: PalaceGardenScene, avatar: true, captionsLeft: 330 },
+  palaceNight: { component: PalaceGardenScene, avatar: true, captionsLeft: 330 },
+  bankSteps: { component: BankStepsScene, avatar: true, captionsLeft: 330 },
+  riverDawn: { component: RiverDawnScene, avatar: true, captionsLeft: 330 },
   doa: { component: DoaScene, avatar: false, captionsLeft: null },
   shore: { component: ShoreScene, avatar: true, captionsLeft: 330 },
   return: { component: ReturnScene, avatar: true, captionsLeft: 330 },

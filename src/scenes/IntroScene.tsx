@@ -19,6 +19,7 @@ import { BigFire } from "./IbrahimScenes";
 import { Ram } from "./IsmailScenes";
 import { StarsArt } from "./YusufScenes";
 import { ScaleArt } from "./SyuaibScenes";
+import { ChestArt } from "./MusaBayiScenes";
 import { StompArt } from "./AyyubScenes";
 import { HudhudArt } from "./HudhudScenes";
 
@@ -241,6 +242,10 @@ export const IntroScene: React.FC<SceneProps> = ({ story }) => {
           ) : hook.art === "scale" ? (
             <div style={{ position: "absolute", left: 330, top: 420 }}>
               <ScaleArt />
+            </div>
+          ) : hook.art === "chest" ? (
+            <div style={{ position: "absolute", left: 200, top: 400 }}>
+              <ChestArt />
             </div>
           ) : hook.art === "stars" ? (
             <div style={{ position: "absolute", left: 330, top: 420 }}>

@@ -39,6 +39,8 @@ export const DoaScene: React.FC<SceneProps> = ({ scene }) => {
   if (!doa) throw new Error(`Scene ${scene.id} butuh data "doa"`);
   // Doa yang panjang (mis. doa Nabi Sulaiman) memakai huruf lebih kecil
   const long = doa.arab.length > 80;
+  // Potongan ayat yang sangat pendek memakai huruf lebih besar
+  const brief = doa.arab.length < 40;
   // Layar sempit (versi Shorts/Reels vertikal): huruf lebih kecil
   const narrow = width < 1300;
 
@@ -93,12 +95,12 @@ export const DoaScene: React.FC<SceneProps> = ({ scene }) => {
           />
         );
       })}
-      <AbsoluteFill style={{ alignItems: "center", paddingTop: narrow ? 30 : long ? 200 : 170, paddingLeft: narrow ? 50 : 140, paddingRight: narrow ? 50 : 140 }}>
+      <AbsoluteFill style={{ alignItems: "center", paddingTop: brief ? (narrow ? 190 : 210) : narrow ? 30 : long ? 200 : 170, paddingLeft: narrow ? 50 : 140, paddingRight: narrow ? 50 : 140 }}>
         <div
           dir="rtl"
           style={{
             fontFamily: arabicFont,
-            fontSize: narrow ? 58 : long ? 70 : 104,
+            fontSize: brief ? (narrow ? 124 : 160) : narrow ? 58 : long ? 70 : 104,
             lineHeight: long ? 1.75 : 1.7,
             textAlign: "center",
             color: warm > 0.5 ? colors.ink : "#FFF3C4",
@@ -118,7 +120,7 @@ export const DoaScene: React.FC<SceneProps> = ({ scene }) => {
           style={{
             fontFamily: titleFont,
             fontStyle: "italic",
-            fontSize: narrow ? 34 : long ? 40 : 54,
+            fontSize: brief ? (narrow ? 68 : 76) : narrow ? 34 : long ? 40 : 54,
             marginTop: long ? 10 : 20,
             maxWidth: 1600,
             textAlign: "center",
@@ -138,7 +140,7 @@ export const DoaScene: React.FC<SceneProps> = ({ scene }) => {
           style={{
             fontFamily: bodyFont,
             fontWeight: 600,
-            fontSize: narrow ? 33 : long ? 38 : 44,
+            fontSize: brief ? (narrow ? 50 : 54) : narrow ? 33 : long ? 38 : 44,
             marginTop: long ? 24 : 30,
             maxWidth: 1400,
             textAlign: "center",

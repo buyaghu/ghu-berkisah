@@ -40,6 +40,8 @@ export type Scene = {
     arti: string;
     sumber: string;
     glowPhrase: string;
+    // Judul ajakan di layar penutup (bawaan: "Yuk, hafalkan doanya!")
+    ajakan?: string;
   };
   // Khusus scene tebak-tebakan
   quiz?: {
@@ -80,7 +82,7 @@ export type Story = {
   // lalu ilustrasi (`art`) dan kartu muncul di kiri
   introHook?: {
     phrase: string;
-    art: "ants" | "fish" | "ark" | "fire" | "ram" | "sea" | "basket" | "stars" | "spring" | "hudhud" | "scale";
+    art: "ants" | "fish" | "ark" | "fire" | "ram" | "sea" | "basket" | "stars" | "spring" | "hudhud" | "scale" | "chest";
     cardPhrase: string;
     cardTitle: string;
     cardArab?: string;
@@ -118,6 +120,18 @@ export type VisualKey =
   | "quake"
   | "cityQuiet"
   | "shareCake"
+  | "riverHome"
+  | "riverHomeNight"
+  | "homeReturn"
+  | "nestCare"
+  | "chestReeds"
+  | "chestRiver"
+  | "chestRiverNight"
+  | "chestPalace"
+  | "palaceGarden"
+  | "palaceNight"
+  | "bankSteps"
+  | "riverDawn"
   | "kingdom"
   | "birds"
   | "road"
