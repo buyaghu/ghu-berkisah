@@ -529,7 +529,15 @@
       "long": "rrU8U5whTa0",
       "short1": "tf3lVQQhZ2o"
     },
-    "instagram": {},
+    "instagram": {
+      "short1": {
+        "media_id": "18158467021557880",
+        "permalink": "https://www.instagram.com/reel/DhU4sxAhjua/",
+        "waktu_tayang": "2026-12-24T16:31:44+07:00",
+        "akun_composio": "instagram_feeler-oftly",
+        "catatan": "username rumahghu dicek, 5 media terakhir tanpa Reels Musa Kecil, sha256 short-1.mp4 cocok, caption dari naskah apa adanya"
+      }
+    },
     "rilis_dir": "rilis/2026-12-23",
     "youtube_status": {
       "long": "public, madeForKids=true (cek API 23 Des 2026 16.30 WIB)",
