@@ -558,7 +558,7 @@
     "kisah": "shalih",
     "judul": "Nabi Shalih & Unta Betina",
     "status": "siap_rilis",
-    "catatan": "Diproduksi 26 Des 2026 (sesi terjadwal). Video 06:13 + 2 Shorts (88 dtk & 85 dtk) di repo privat rilis/2026-12-26/. QC naskah Ratri 26 Des: 4 perbaikan wajib + 5 saran diterapkan; dicocokkan ke equran.id & basis data hadits daring. BELUM dicek ustadz/ustadzah. Tombol 'Subscribe' di kartu penutup video panjang dihapus (rapat 2026-52). Tanpa thumbnail kustom. Riwayat: QC Ratri 12 Des: OK dengan catatan. QS. Al-A'raf: 73–79; Hud: 61–68; Asy-Syu'ara: 141–159; Asy-Syams: 11–15; Al-Qamar: 23–31; (opsional An-Naml 45–53, diringkas). HR. Bukhari: Nabi ﷺ melewati Al-Hijr. Hikmah: giliran air (Asy-Syu'ara 155), sayang hewan. HINDARI: unta keluar dari batu atas permintaan kaum, anak unta menangis, nama penyembelih, wajah kuning-merah-hitam 3 hari. Visual: tanpa penyembelihan/darah/jasad; azab cukup suara gemuruh & kota sepi.",
+    "catatan": "STATUS TERBARU: 26 Des 2026 15.06 WIB (Claude, sesi Upload YouTube): long 'Kisah Nabi Shalih | Unta Betina yang Istimewa | Ghu Berkisah' diunggah ke Ghu Berkisah (ID Wh1EUL6lkQ8, sha256 cocok; cek duplikat 15 unggahan terakhir: belum ada) sebagai PRIVATE, kategori 27, madeForKids=true (terverifikasi API), judul/deskripsi/tag dari youtube-meta.json, tanpa thumbnail kustom (tidak ada file). publishAt tidak bisa diset (YOUTUBE_UPDATE_VIDEO tanpa field itu); sesi ini mengubah ke Publik pukul 16.30 WIB. JANGAN unggah ulang. Riwayat: Diproduksi 26 Des 2026 (sesi terjadwal). Video 06:13 + 2 Shorts (88 dtk & 85 dtk) di repo privat rilis/2026-12-26/. QC naskah Ratri 26 Des: 4 perbaikan wajib + 5 saran diterapkan; dicocokkan ke equran.id & basis data hadits daring. BELUM dicek ustadz/ustadzah. Tombol 'Subscribe' di kartu penutup video panjang dihapus (rapat 2026-52). Tanpa thumbnail kustom. Riwayat: QC Ratri 12 Des: OK dengan catatan. QS. Al-A'raf: 73–79; Hud: 61–68; Asy-Syu'ara: 141–159; Asy-Syams: 11–15; Al-Qamar: 23–31; (opsional An-Naml 45–53, diringkas). HR. Bukhari: Nabi ﷺ melewati Al-Hijr. Hikmah: giliran air (Asy-Syu'ara 155), sayang hewan. HINDARI: unta keluar dari batu atas permintaan kaum, anak unta menangis, nama penyembelih, wajah kuning-merah-hitam 3 hari. Visual: tanpa penyembelihan/darah/jasad; azab cukup suara gemuruh & kota sepi.",
     "tayang": {
       "long": "2026-12-26T16:30+07:00",
       "short1": "2026-12-27T16:30+07:00",
@@ -568,9 +568,14 @@
       "Short-shalih-1-giliran",
       "Short-shalih-2-dekat"
     ],
-    "youtube": {},
+    "youtube": {
+      "long": "Wh1EUL6lkQ8"
+    },
     "instagram": {},
-    "rilis_dir": "rilis/2026-12-26"
+    "rilis_dir": "rilis/2026-12-26",
+    "youtube_status": {
+      "long": "private, madeForKids=true (cek API 26 Des 2026 15.06 WIB)"
+    }
   },
   {
     "paket": 16,
