@@ -7,7 +7,7 @@ export type ShortDef = {
   storyId: string;
   title: string;
   // Ilustrasi di layar judul
-  art: "ants" | "doa" | "stars" | "chest";
+  art: "ants" | "doa" | "stars" | "chest" | "camel";
   // Melengkapi kalimat pembuka: "Kali ini, saya ingin berkisah tentang …"
   introTopic: string;
   sceneIds: string[];
@@ -250,6 +250,30 @@ export const shorts: ShortDef[] = [
     art: "stars",
     introTopic: "janji Allah yang selalu benar, dari kisah Nabi Musa 'alaihissalam, yang saat bayi dihanyutkan di sungai lalu selamat",
     sceneIds: ["08-kembali", "09-ayat"],
+    outro: { id: "short-outro-amal", text: "" },
+  },
+  {
+    id: "Short-shalih-1-giliran",
+    storyId: "shalih",
+    title: "Unta Punya Giliran?",
+    art: "camel",
+    introTopic: "unta betina yang punya giliran minum sendiri, dari kisah Nabi Shalih 'alaihissalam",
+    sceneIds: ["06-unta", "07-giliran"],
+    // Penutup khusus: menjawab pertanyaan "apakah mereka mau taat?" + pesan sabar menunggu giliran
+    outro: {
+      id: "short-outro-shalih-1",
+      text:
+        "Sayangnya, mereka tidak mau taat. Kalau kita, sabar menunggu giliran, ya! " +
+        "Yuk, ucapkan subhanallah bersama Ghu! Subhanallah! Sampai jumpa lagi teman-teman, ilal liqo!",
+    },
+  },
+  {
+    id: "Short-shalih-2-dekat",
+    storyId: "shalih",
+    title: "Siapa yang Selalu Dekat?",
+    art: "stars",
+    introTopic: "Allah yang Maha Dekat dan mengabulkan doa, dari nasihat Nabi Shalih 'alaihissalam",
+    sceneIds: ["03-seruan", "04-dekat"],
     outro: { id: "short-outro-amal", text: "" },
   },
 ];

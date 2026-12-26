@@ -82,7 +82,7 @@ export type Story = {
   // lalu ilustrasi (`art`) dan kartu muncul di kiri
   introHook?: {
     phrase: string;
-    art: "ants" | "fish" | "ark" | "fire" | "ram" | "sea" | "basket" | "stars" | "spring" | "hudhud" | "scale" | "chest";
+    art: "ants" | "fish" | "ark" | "fire" | "ram" | "sea" | "basket" | "stars" | "spring" | "hudhud" | "scale" | "chest" | "camel";
     cardPhrase: string;
     cardTitle: string;
     cardArab?: string;
@@ -132,6 +132,25 @@ export type VisualKey =
   | "palaceNight"
   | "bankSteps"
   | "riverDawn"
+  | "rockCity"
+  | "rockCityDusk"
+  | "rockQuiet"
+  | "rockRumble"
+  | "rockCarve"
+  | "oasis"
+  | "cloudOasis"
+  | "sproutLand"
+  | "nearNight"
+  | "camelGraze"
+  | "camelMeadow"
+  | "camelWell"
+  | "wellJars"
+  | "wellEmpty"
+  | "wellOld"
+  | "turnBoard"
+  | "threeDays"
+  | "petCare"
+  | "swingTurn"
   | "kingdom"
   | "birds"
   | "road"

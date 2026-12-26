@@ -43,6 +43,7 @@ import { SwallowScene } from "./SwallowScene";
 import { DawnDuskScene, MihrabScene, NameStarScene, ScrollLightScene, StarsLampScene, ThreeNightsScene, WorkshopScene } from "./ZakariyaScenes";
 import { AikahScene, CityQuietScene, CoinsScene, DoorLightScene, MadyanScene, MarketScene, MeasureScene, QuakeScene, ScaleScene, ShareCakeScene, SkyCloudScene } from "./SyuaibScenes";
 import { BankStepsScene, ChestPalaceScene, ChestReedsScene, ChestRiverScene, NestCareScene, PalaceGardenScene, RiverDawnScene, RiverHomeScene } from "./MusaBayiScenes";
+import { CamelScene, NearNightScene, OasisScene, PetCareScene, RockCarveScene, RockCityScene, ShalihWellScene, SproutLandScene, SwingTurnScene, ThreeDaysScene, TurnBoardScene } from "./ShalihScenes";
 
 type VisualConfig = {
   component: React.FC<SceneProps>;
@@ -194,6 +195,25 @@ export const visuals: Record<VisualKey, VisualConfig> = {
   palaceNight: { component: PalaceGardenScene, avatar: true, captionsLeft: 330 },
   bankSteps: { component: BankStepsScene, avatar: true, captionsLeft: 330 },
   riverDawn: { component: RiverDawnScene, avatar: true, captionsLeft: 330 },
+  rockCity: { component: RockCityScene, avatar: true, captionsLeft: 330 },
+  rockCityDusk: { component: RockCityScene, avatar: true, captionsLeft: 330 },
+  rockQuiet: { component: RockCityScene, avatar: true, captionsLeft: 330 },
+  rockRumble: { component: RockCityScene, avatar: true, captionsLeft: 330 },
+  rockCarve: { component: RockCarveScene, avatar: true, captionsLeft: 330 },
+  oasis: { component: OasisScene, avatar: true, captionsLeft: 330 },
+  cloudOasis: { component: OasisScene, avatar: true, captionsLeft: 330 },
+  sproutLand: { component: SproutLandScene, avatar: true, captionsLeft: 330 },
+  nearNight: { component: NearNightScene, avatar: true, captionsLeft: 330 },
+  camelGraze: { component: CamelScene, avatar: true, captionsLeft: 330 },
+  camelMeadow: { component: CamelScene, avatar: true, captionsLeft: 330 },
+  camelWell: { component: ShalihWellScene, avatar: true, captionsLeft: 330 },
+  wellJars: { component: ShalihWellScene, avatar: true, captionsLeft: 330 },
+  wellEmpty: { component: ShalihWellScene, avatar: true, captionsLeft: 330 },
+  wellOld: { component: ShalihWellScene, avatar: true, captionsLeft: 330 },
+  turnBoard: { component: TurnBoardScene, avatar: true, captionsLeft: 330 },
+  threeDays: { component: ThreeDaysScene, avatar: true, captionsLeft: 330 },
+  petCare: { component: PetCareScene, avatar: true, captionsLeft: 330 },
+  swingTurn: { component: SwingTurnScene, avatar: true, captionsLeft: 330 },
   doa: { component: DoaScene, avatar: false, captionsLeft: null },
   shore: { component: ShoreScene, avatar: true, captionsLeft: 330 },
   return: { component: ReturnScene, avatar: true, captionsLeft: 330 },

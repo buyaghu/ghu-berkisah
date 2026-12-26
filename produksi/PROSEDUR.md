@@ -67,6 +67,8 @@ Akun:
 4. **Suara**: buat VO tiap scene dengan ElevenLabs (satu flow per episode), unduh ke
    `public/voiceover/<kisah>/`, transkripsi dengan Scribe untuk timing kata, tulis `manifest.json`
    (format sama dengan `public/voiceover/sulaiman/manifest.json`). SFX baru hanya jika belum ada di `public/sfx/`.
+   Hemat kredit: hasil `creative_get_flow_run_status` untuk VO sudah memuat waktu tiap kata (`media[].words`), jadi
+   Scribe tidak wajib (transkripsi gabungan 7 menit = ±2.585 kredit, hampir sebesar seluruh VO).
 5. **Shorts**: tambahkan 2 Shorts di `src/shorts.ts` (bagian paling menarik + bagian doa/hikmah),
    buat VO pembuka Shorts (`public/voiceover/shorts/manifest.json`). VO penutup `short-outro` dipakai ulang.
    Tulis `naskah/<kisah>-youtube.md` dan `naskah/<kisah>-shorts.md` (judul, deskripsi + timestamp, sumber,

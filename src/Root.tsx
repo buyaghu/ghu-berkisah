@@ -102,7 +102,8 @@ export const RemotionRoot: React.FC = () => {
           defaultProps={{
             story,
             data: null,
-            showSubscribe: true,
+            // Tanpa ajakan subscribe ke anak (rapat 2026-52, channel Made for Kids)
+            showSubscribe: false,
             sfxVolume: 1,
           }}
           calculateMetadata={calculateMetadata}
