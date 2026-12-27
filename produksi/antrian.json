@@ -572,7 +572,15 @@
       "long": "Wh1EUL6lkQ8",
       "short1": "MPpFWE_WUC8"
     },
-    "instagram": {},
+    "instagram": {
+      "short1": {
+        "media_id": "18169083661498572",
+        "permalink": "https://www.instagram.com/reel/Dhcm-v1BqWu/",
+        "waktu_tayang": "2026-12-27T16:30:47+07:00",
+        "akun_composio": "instagram_feeler-oftly",
+        "catatan": "username rumahghu dicek, 5 media terakhir tanpa Reels Shalih, sha256 short-1.mp4 cocok, caption dari naskah apa adanya"
+      }
+    },
     "rilis_dir": "rilis/2026-12-26",
     "youtube_status": {
       "long": "public, madeForKids=true (cek API 26 Des 2026 16.30 WIB)",
