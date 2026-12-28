@@ -557,7 +557,7 @@
     "paket": 15,
     "kisah": "shalih",
     "judul": "Nabi Shalih & Unta Betina",
-    "status": "tayang_short1",
+    "status": "selesai",
     "catatan": "STATUS TERBARU: 28 Des 2026 16.30 WIB (Claude): short2 qk6dmWc3mXw diubah ke PUBLIK pukul 16.30 WIB (terverifikasi API: public, processed, madeForKids=true). https://youtube.com/shorts/qk6dmWc3mXw Status tetap tayang_short1 sampai Reels short2 terbit, lalu selesai. Riwayat: STATUS TERBARU: 28 Des 2026 15.04 WIB (Claude, sesi Upload YouTube): short2 'Siapa yang Selalu Dekat dengan Kita? ✨ | Kisah Nabi Shalih #shorts' diunggah ke Ghu Berkisah (ID qk6dmWc3mXw, sha256 cocok; cek duplikat 41 unggahan channel: belum ada) sebagai PRIVATE, kategori 27, judul/deskripsi/tag dari youtube-meta.json, tanpa thumbnail kustom (tidak ada file). publishAt tidak bisa diset (YOUTUBE_UPDATE_VIDEO tanpa field itu); sesi ini mengubah ke Publik pukul 16.30 WIB. JANGAN unggah ulang. Riwayat: STATUS TERBARU: 27 Des 2026 16.30 WIB (Claude): short1 MPpFWE_WUC8 diubah ke PUBLIK pukul 16.30 WIB (terverifikasi API: public, processed, madeForKids=true). https://youtube.com/shorts/MPpFWE_WUC8 Riwayat: STATUS TERBARU: 27 Des 2026 15.05 WIB (Claude, sesi Upload YouTube): short1 'Unta Punya Giliran Minum? Kok Bisa? 🐪 | Kisah Nabi Shalih #shorts' diunggah ke Ghu Berkisah (ID MPpFWE_WUC8, sha256 cocok; cek duplikat 40 unggahan channel: belum ada) sebagai PRIVATE, kategori 27, judul/deskripsi/tag dari youtube-meta.json, tanpa thumbnail kustom (tidak ada file). publishAt tidak bisa diset (YOUTUBE_UPDATE_VIDEO tanpa field itu); sesi ini mengubah ke Publik pukul 16.30 WIB. JANGAN unggah ulang. Riwayat: STATUS TERBARU: 26 Des 2026 16.30 WIB (Claude): long Wh1EUL6lkQ8 diubah ke PUBLIK pukul 16.30 WIB (terverifikasi API: public, processed, madeForKids=true). https://youtu.be/Wh1EUL6lkQ8 Riwayat: STATUS TERBARU: 26 Des 2026 15.06 WIB (Claude, sesi Upload YouTube): long 'Kisah Nabi Shalih | Unta Betina yang Istimewa | Ghu Berkisah' diunggah ke Ghu Berkisah (ID Wh1EUL6lkQ8, sha256 cocok; cek duplikat 15 unggahan terakhir: belum ada) sebagai PRIVATE, kategori 27, madeForKids=true (terverifikasi API), judul/deskripsi/tag dari youtube-meta.json, tanpa thumbnail kustom (tidak ada file). publishAt tidak bisa diset (YOUTUBE_UPDATE_VIDEO tanpa field itu); sesi ini mengubah ke Publik pukul 16.30 WIB. JANGAN unggah ulang. Riwayat: Diproduksi 26 Des 2026 (sesi terjadwal). Video 06:13 + 2 Shorts (88 dtk & 85 dtk) di repo privat rilis/2026-12-26/. QC naskah Ratri 26 Des: 4 perbaikan wajib + 5 saran diterapkan; dicocokkan ke equran.id & basis data hadits daring. BELUM dicek ustadz/ustadzah. Tombol 'Subscribe' di kartu penutup video panjang dihapus (rapat 2026-52). Tanpa thumbnail kustom. Riwayat: QC Ratri 12 Des: OK dengan catatan. QS. Al-A'raf: 73–79; Hud: 61–68; Asy-Syu'ara: 141–159; Asy-Syams: 11–15; Al-Qamar: 23–31; (opsional An-Naml 45–53, diringkas). HR. Bukhari: Nabi ﷺ melewati Al-Hijr. Hikmah: giliran air (Asy-Syu'ara 155), sayang hewan. HINDARI: unta keluar dari batu atas permintaan kaum, anak unta menangis, nama penyembelih, wajah kuning-merah-hitam 3 hari. Visual: tanpa penyembelihan/darah/jasad; azab cukup suara gemuruh & kota sepi.",
     "tayang": {
       "long": "2026-12-26T16:30+07:00",
@@ -580,6 +580,13 @@
         "waktu_tayang": "2026-12-27T16:30:47+07:00",
         "akun_composio": "instagram_feeler-oftly",
         "catatan": "username rumahghu dicek, 5 media terakhir tanpa Reels Shalih, sha256 short-1.mp4 cocok, caption dari naskah apa adanya"
+      },
+      "short2": {
+        "media_id": "18028738667710732",
+        "permalink": "https://www.instagram.com/reel/DhfL6duzODK/",
+        "waktu_tayang": "2026-12-28T16:31:59+07:00",
+        "akun_composio": "instagram_feeler-oftly",
+        "catatan": "username rumahghu dicek, 5 media terakhir tanpa Reels short2 Shalih, sha256 short-2.mp4 cocok, caption dari naskah apa adanya"
       }
     },
     "rilis_dir": "rilis/2026-12-26",
