@@ -20,6 +20,7 @@ import { ShotSeries } from "./components/ShotSeries";
 import { StarsArt } from "./scenes/YusufScenes";
 import { ChestArt } from "./scenes/MusaBayiScenes";
 import { CamelArt } from "./scenes/ShalihScenes";
+import { CloudArt } from "./scenes/HudScenes";
 import { SceneSfx } from "./Episode";
 import type { EpisodeData } from "./lib/metadata";
 import { usePhraseFrame, VoiceProvider, type SceneVoice } from "./lib/voice";
@@ -211,6 +212,10 @@ const ShortIntro: React.FC<{ story: Story; short: ShortDef; available: string[] 
         ) : short.art === "camel" ? (
           <div style={{ position: "absolute", left: 40, top: -40, scale: "0.95", transformOrigin: "50% 0%" }}>
             <CamelArt />
+          </div>
+        ) : short.art === "cloud" ? (
+          <div style={{ position: "absolute", left: 40, top: -40, scale: "0.95", transformOrigin: "50% 0%" }}>
+            <CloudArt />
           </div>
         ) : short.art === "stars" ? (
           <div style={{ display: "flex", justifyContent: "center", scale: "0.78", transformOrigin: "50% 0%" }}>

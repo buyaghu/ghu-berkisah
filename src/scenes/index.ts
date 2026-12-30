@@ -44,6 +44,7 @@ import { DawnDuskScene, MihrabScene, NameStarScene, ScrollLightScene, StarsLampS
 import { AikahScene, CityQuietScene, CoinsScene, DoorLightScene, MadyanScene, MarketScene, MeasureScene, QuakeScene, ScaleScene, ShareCakeScene, SkyCloudScene } from "./SyuaibScenes";
 import { BankStepsScene, ChestPalaceScene, ChestReedsScene, ChestRiverScene, NestCareScene, PalaceGardenScene, RiverDawnScene, RiverHomeScene } from "./MusaBayiScenes";
 import { CamelScene, NearNightScene, OasisScene, PetCareScene, RockCarveScene, RockCityScene, ShalihWellScene, SproutLandScene, SwingTurnScene, ThreeDaysScene, TurnBoardScene } from "./ShalihScenes";
+import { AdGardenScene, AdPalaceScene, AdPathScene, AdPillarsScene, AdSafeScene, AdStrongScene, AdValleyScene, CloudComingScene, CreaturesScene, RainGiftScene, WestWindScene, WindDaysScene, WindHomeScene, WindSignsScene, WindValleyScene, WindowScene } from "./HudScenes";
 
 type VisualConfig = {
   component: React.FC<SceneProps>;
@@ -214,6 +215,28 @@ export const visuals: Record<VisualKey, VisualConfig> = {
   threeDays: { component: ThreeDaysScene, avatar: true, captionsLeft: 330 },
   petCare: { component: PetCareScene, avatar: true, captionsLeft: 330 },
   swingTurn: { component: SwingTurnScene, avatar: true, captionsLeft: 330 },
+  adValley: { component: AdValleyScene, avatar: true, captionsLeft: 330 },
+  adValleyDusk: { component: AdValleyScene, avatar: true, captionsLeft: 330 },
+  adNight: { component: AdValleyScene, avatar: true, captionsLeft: 330 },
+  adDawn: { component: AdValleyScene, avatar: true, captionsLeft: 330 },
+  adQuiet: { component: AdValleyScene, avatar: true, captionsLeft: 330 },
+  adStrong: { component: AdStrongScene, avatar: true, captionsLeft: 330 },
+  adGarden: { component: AdGardenScene, avatar: true, captionsLeft: 330 },
+  adPillars: { component: AdPillarsScene, avatar: true, captionsLeft: 330 },
+  adPalace: { component: AdPalaceScene, avatar: true, captionsLeft: 330 },
+  adPath: { component: AdPathScene, avatar: true, captionsLeft: 330 },
+  rainGift: { component: RainGiftScene, avatar: true, captionsLeft: 330 },
+  creatures: { component: CreaturesScene, avatar: true, captionsLeft: 330 },
+  cloudComing: { component: CloudComingScene, avatar: true, captionsLeft: 330 },
+  cloudOver: { component: CloudComingScene, avatar: true, captionsLeft: 330 },
+  windSigns: { component: WindSignsScene, avatar: true, captionsLeft: 330 },
+  windValley: { component: WindValleyScene, avatar: true, captionsLeft: 330 },
+  windDays: { component: WindDaysScene, avatar: true, captionsLeft: 330 },
+  westWind: { component: WestWindScene, avatar: true, captionsLeft: 330 },
+  adSafe: { component: AdSafeScene, avatar: true, captionsLeft: 330 },
+  windowCloud: { component: WindowScene, avatar: true, captionsLeft: 330 },
+  windowRain: { component: WindowScene, avatar: true, captionsLeft: 330 },
+  windHome: { component: WindHomeScene, avatar: true, captionsLeft: 330 },
   doa: { component: DoaScene, avatar: false, captionsLeft: null },
   shore: { component: ShoreScene, avatar: true, captionsLeft: 330 },
   return: { component: ReturnScene, avatar: true, captionsLeft: 330 },

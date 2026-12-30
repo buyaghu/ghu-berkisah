@@ -82,7 +82,9 @@ export type Story = {
   // lalu ilustrasi (`art`) dan kartu muncul di kiri
   introHook?: {
     phrase: string;
-    art: "ants" | "fish" | "ark" | "fire" | "ram" | "sea" | "basket" | "stars" | "spring" | "hudhud" | "scale" | "chest" | "camel";
+    art: "ants" | "fish" | "ark" | "fire" | "ram" | "sea" | "basket" | "stars" | "spring" | "hudhud" | "scale" | "chest" | "camel" | "cloud";
+    // Benda kunci + pertanyaan yang sudah tampil di layar sejak detik pertama, di bawah ucapan bismillah (rapat 2026-53)
+    teaser?: string;
     cardPhrase: string;
     cardTitle: string;
     cardArab?: string;
@@ -151,6 +153,28 @@ export type VisualKey =
   | "threeDays"
   | "petCare"
   | "swingTurn"
+  | "adValley"
+  | "adValleyDusk"
+  | "adNight"
+  | "adDawn"
+  | "adSafe"
+  | "adQuiet"
+  | "cloudComing"
+  | "cloudOver"
+  | "windValley"
+  | "adStrong"
+  | "adGarden"
+  | "adPillars"
+  | "adPalace"
+  | "adPath"
+  | "rainGift"
+  | "creatures"
+  | "windSigns"
+  | "windDays"
+  | "westWind"
+  | "windowCloud"
+  | "windowRain"
+  | "windHome"
   | "kingdom"
   | "birds"
   | "road"

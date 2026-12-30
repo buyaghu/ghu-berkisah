@@ -41,7 +41,7 @@ const SAND: Record<Mood, string> = {
 
 // ---------- Ornamen ----------
 
-const Twinkle: React.FC<{ n?: number; seed: string; color?: string; left?: number; top?: number; width?: number; height?: number }> = ({
+export const Twinkle: React.FC<{ n?: number; seed: string; color?: string; left?: number; top?: number; width?: number; height?: number }> = ({
   n = 10,
   seed,
   color = colors.gold,
@@ -76,7 +76,7 @@ const Twinkle: React.FC<{ n?: number; seed: string; color?: string; left?: numbe
   );
 };
 
-const Birds: React.FC<{ n?: number; top?: number }> = ({ n = 3, top = 150 }) => {
+export const Birds: React.FC<{ n?: number; top?: number }> = ({ n = 3, top = 150 }) => {
   const frame = useCurrentFrame();
   return (
     <>
@@ -89,7 +89,7 @@ const Birds: React.FC<{ n?: number; top?: number }> = ({ n = 3, top = 150 }) => 
   );
 };
 
-const Backdrop: React.FC<{ mood: Mood; seed: string }> = ({ mood, seed }) => (
+export const Backdrop: React.FC<{ mood: Mood; seed: string }> = ({ mood, seed }) => (
   <>
     <AbsoluteFill style={{ background: SKY[mood] }} />
     {mood === "night" ? (
@@ -151,7 +151,7 @@ const Cliff: React.FC<{ mood: Mood }> = ({ mood }) => {
   );
 };
 
-const Palm: React.FC<{ x: number; y: number; s?: number; seed: string; fruit?: boolean }> = ({ x, y, s = 1, seed, fruit = true }) => {
+export const Palm: React.FC<{ x: number; y: number; s?: number; seed: string; fruit?: boolean }> = ({ x, y, s = 1, seed, fruit = true }) => {
   const frame = useCurrentFrame();
   const sway = Math.sin(frame / 24 + random(seed) * 6) * 2.4;
   return (
@@ -256,7 +256,7 @@ const StoneWell: React.FC<{ x: number; y: number; s?: number; dim?: boolean }> =
   );
 };
 
-const Jar: React.FC<{ x: number; y: number; s?: number; color?: string }> = ({ x, y, s = 1, color = "#C8693A" }) => (
+export const Jar: React.FC<{ x: number; y: number; s?: number; color?: string }> = ({ x, y, s = 1, color = "#C8693A" }) => (
   <svg width={130} height={180} viewBox="0 0 130 180" style={{ position: "absolute", left: x, top: y, scale: `${s}`, transformOrigin: "50% 100%" }}>
     <path d="M42 10 L88 10 L84 44 C126 66 128 130 92 176 L38 176 C2 130 4 66 46 44 Z" fill={color} />
     <ellipse cx={65} cy={12} rx={25} ry={8} fill="#7A3A1E" />
@@ -265,7 +265,7 @@ const Jar: React.FC<{ x: number; y: number; s?: number; color?: string }> = ({ x
   </svg>
 );
 
-const Grass: React.FC<{ y: number; n?: number; seed: string; left?: number; width?: number }> = ({ y, n = 40, seed, left = 0, width = 1920 }) => {
+export const Grass: React.FC<{ y: number; n?: number; seed: string; left?: number; width?: number }> = ({ y, n = 40, seed, left = 0, width = 1920 }) => {
   const frame = useCurrentFrame();
   return (
     <svg width={1920} height={120} style={{ position: "absolute", left: 0, top: y, overflow: "visible" }}>

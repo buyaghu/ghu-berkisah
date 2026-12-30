@@ -21,6 +21,7 @@ import { StarsArt } from "./YusufScenes";
 import { ScaleArt } from "./SyuaibScenes";
 import { ChestArt } from "./MusaBayiScenes";
 import { CamelArt } from "./ShalihScenes";
+import { CloudArt } from "./HudScenes";
 import { StompArt } from "./AyyubScenes";
 import { HudhudArt } from "./HudhudScenes";
 
@@ -180,6 +181,16 @@ export const IntroScene: React.FC<SceneProps> = ({ story }) => {
         Bismillah
       </div>
 
+      {/* Benda kunci + pertanyaan sejak detik pertama, sampai judul muncul */}
+      {hook?.teaser && frame < titleAt && (
+        <div style={{ position: "absolute", left: 830, top: 350, opacity: interpolate(frame, [4, 14, titleAt - 12, titleAt], [0, 1, 1, 0], clamp) }}>
+          {hook.art === "cloud" ? <CloudArt /> : null}
+          <div style={{ position: "absolute", left: 340, top: -140, width: 700, textAlign: "center", fontFamily: titleFont, fontWeight: 700, fontSize: 88, color: colors.maroon, textShadow: `5px 5px 0 ${colors.white}` }}>
+            {hook.teaser}
+          </div>
+        </div>
+      )}
+
       {/* Judul episode (kanan) */}
       <div
         style={{
@@ -251,6 +262,10 @@ export const IntroScene: React.FC<SceneProps> = ({ story }) => {
           ) : hook.art === "camel" ? (
             <div style={{ position: "absolute", left: 200, top: 390 }}>
               <CamelArt />
+            </div>
+          ) : hook.art === "cloud" ? (
+            <div style={{ position: "absolute", left: 200, top: 390 }}>
+              <CloudArt />
             </div>
           ) : hook.art === "stars" ? (
             <div style={{ position: "absolute", left: 330, top: 420 }}>

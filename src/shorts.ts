@@ -7,7 +7,7 @@ export type ShortDef = {
   storyId: string;
   title: string;
   // Ilustrasi di layar judul
-  art: "ants" | "doa" | "stars" | "chest" | "camel";
+  art: "ants" | "doa" | "stars" | "chest" | "camel" | "cloud";
   // Melengkapi kalimat pembuka: "Kali ini, saya ingin berkisah tentang …"
   introTopic: string;
   sceneIds: string[];
@@ -274,6 +274,30 @@ export const shorts: ShortDef[] = [
     art: "stars",
     introTopic: "Allah yang Maha Dekat dan mengabulkan doa, dari nasihat Nabi Shalih 'alaihissalam",
     sceneIds: ["03-seruan", "04-dekat"],
+    outro: { id: "short-outro-amal", text: "" },
+  },
+  {
+    id: "Short-hud-1-awan",
+    storyId: "hud",
+    title: "Hujan, atau Bukan?",
+    art: "cloud",
+    introTopic: "awan besar yang disangka hujan, dari kisah Nabi Hud 'alaihissalam dan kaum 'Ad",
+    sceneIds: ["08-awan", "09-angin"],
+    // Penutup khusus: ditutup dengan harapan (Nabi Hud & orang beriman diselamatkan, QS. Hud: 58)
+    outro: {
+      id: "short-outro-hud-1",
+      text:
+        "Nabi Hud dan orang-orang yang beriman, diselamatkan Allah dengan rahmat-Nya. " +
+        "Yuk, ucapkan subhanallah bersama Ghu! Subhanallah! Sampai jumpa lagi teman-teman, ilal liqo!",
+    },
+  },
+  {
+    id: "Short-hud-2-doa",
+    storyId: "hud",
+    title: "Doa Apa Saat Angin?",
+    art: "cloud",
+    introTopic: "doa yang dibaca Nabi Muhammad shallallahu 'alaihi wa sallam, saat angin bertiup kencang",
+    sceneIds: ["11-khawatir", "12-doa"],
     outro: { id: "short-outro-amal", text: "" },
   },
 ];
