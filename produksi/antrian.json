@@ -615,7 +615,15 @@
       "long": "PaCQtCmAwBc",
       "short1": "_YzWthUw-4E"
     },
-    "instagram": {},
+    "instagram": {
+      "short1": {
+        "media_id": "18052239860837042",
+        "permalink": "https://www.instagram.com/reel/Dhm6Q66l4tt/",
+        "waktu_tayang": "2026-12-31T16:31:45+07:00",
+        "akun_composio": "instagram_feeler-oftly",
+        "catatan": "username rumahghu dicek, 8 media terakhir tanpa Reels Hud, sha256 short-1.mp4 cocok, caption dari naskah apa adanya"
+      }
+    },
     "rilis_dir": "rilis/2026-12-30"
   },
   {
