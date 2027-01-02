@@ -7,12 +7,13 @@ export type ShortDef = {
   storyId: string;
   title: string;
   // Ilustrasi di layar judul
-  art: "ants" | "doa" | "stars" | "chest" | "camel" | "cloud";
+  art: "ants" | "doa" | "stars" | "chest" | "camel" | "cloud" | "tree";
   // Melengkapi kalimat pembuka: "Kali ini, saya ingin berkisah tentang …"
   introTopic: string;
   sceneIds: string[];
   // Penutup khusus (mis. CTA amal untuk anak, rapat W51). Tanpa ini dipakai VO penutup bersama.
-  outro?: { id: string; text: string };
+  // cta = teks ajakan di kartu penutup (bawaan: "Yuk, ucapkan Subhanallah!")
+  outro?: { id: string; text: string; cta?: string };
 };
 
 export const shorts: ShortDef[] = [
@@ -298,6 +299,31 @@ export const shorts: ShortDef[] = [
     art: "cloud",
     introTopic: "doa yang dibaca Nabi Muhammad shallallahu 'alaihi wa sallam, saat angin bertiup kencang",
     sceneIds: ["11-khawatir", "12-doa"],
+    outro: { id: "short-outro-amal", text: "" },
+  },
+  {
+    id: "Short-adam-1-pohon",
+    storyId: "adam",
+    title: "Pohon Apa Itu?",
+    art: "tree",
+    introTopic: "satu pohon yang tidak boleh didekati, dari kisah Nabi Adam 'alaihissalam",
+    sceneIds: ["06-surga", "07-bisikan"],
+    // Penutup khusus: ditutup dengan harapan (tobat diterima, QS. Al-Baqarah: 37)
+    outro: {
+      id: "short-outro-adam-1",
+      cta: "Yuk, ucapkan Alhamdulillah!",
+      text:
+        "Nabi Adam lupa, dan mereka berdua memakan dari pohon itu. Lalu, keduanya memohon ampun kepada Allah. Dan Allah menerima tobatnya. " +
+        "Yuk, ucapkan alhamdulillah bersama Ghu! Alhamdulillah! Sampai jumpa lagi teman-teman, ilal liqo!",
+    },
+  },
+  {
+    id: "Short-adam-2-doa",
+    storyId: "adam",
+    title: "Doa Saat Berbuat Salah",
+    art: "stars",
+    introTopic: "doa pendek saat kita berbuat salah, dari kisah Nabi Adam 'alaihissalam",
+    sceneIds: ["09-mengaku", "10-doa"],
     outro: { id: "short-outro-amal", text: "" },
   },
 ];

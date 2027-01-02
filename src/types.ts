@@ -82,7 +82,7 @@ export type Story = {
   // lalu ilustrasi (`art`) dan kartu muncul di kiri
   introHook?: {
     phrase: string;
-    art: "ants" | "fish" | "ark" | "fire" | "ram" | "sea" | "basket" | "stars" | "spring" | "hudhud" | "scale" | "chest" | "camel" | "cloud";
+    art: "ants" | "fish" | "ark" | "fire" | "ram" | "sea" | "basket" | "stars" | "spring" | "hudhud" | "scale" | "chest" | "camel" | "cloud" | "tree";
     // Benda kunci + pertanyaan yang sudah tampil di layar sejak detik pertama, di bawah ucapan bismillah (rapat 2026-53)
     teaser?: string;
     cardPhrase: string;
@@ -98,6 +98,24 @@ export type Story = {
 
 export type VisualKey =
   | "intro"
+  | "earthEmpty"
+  | "earthGlobe"
+  | "soil"
+  | "names"
+  | "learn"
+  | "salamSky"
+  | "salamHome"
+  | "duskLand"
+  | "fireSoil"
+  | "paradise"
+  | "oneTree"
+  | "treeDusk"
+  | "leavesFall"
+  | "nightGlow"
+  | "spill"
+  | "dawnLight"
+  | "bloom"
+  | "lightPath"
   | "workshop"
   | "mihrab"
   | "mihrabRezeki"

@@ -21,6 +21,7 @@ import { StarsArt } from "./scenes/YusufScenes";
 import { ChestArt } from "./scenes/MusaBayiScenes";
 import { CamelArt } from "./scenes/ShalihScenes";
 import { CloudArt } from "./scenes/HudScenes";
+import { TreeArt } from "./scenes/AdamScenes";
 import { SceneSfx } from "./Episode";
 import type { EpisodeData } from "./lib/metadata";
 import { usePhraseFrame, VoiceProvider, type SceneVoice } from "./lib/voice";
@@ -217,6 +218,10 @@ const ShortIntro: React.FC<{ story: Story; short: ShortDef; available: string[] 
           <div style={{ position: "absolute", left: 40, top: -40, scale: "0.95", transformOrigin: "50% 0%" }}>
             <CloudArt />
           </div>
+        ) : short.art === "tree" ? (
+          <div style={{ position: "absolute", left: 40, top: -20, scale: "0.95", transformOrigin: "50% 0%" }}>
+            <TreeArt />
+          </div>
         ) : short.art === "stars" ? (
           <div style={{ display: "flex", justifyContent: "center", scale: "0.78", transformOrigin: "50% 0%" }}>
             <StarsArt />
@@ -383,7 +388,7 @@ export const Short: React.FC<ShortProps> = ({ story, short, data, channelName, i
               channelName={channelName}
               instagram={instagram}
               available={data.availableSfx}
-              cta={short.outro ? "Yuk, ucapkan Subhanallah!" : undefined}
+              cta={short.outro ? (short.outro.cta ?? "Yuk, ucapkan Subhanallah!") : undefined}
             />
             <VoiceAudio voice={data.voices[outroId]} />
           </VoiceProvider>

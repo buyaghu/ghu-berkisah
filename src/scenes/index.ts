@@ -45,6 +45,7 @@ import { AikahScene, CityQuietScene, CoinsScene, DoorLightScene, MadyanScene, Ma
 import { BankStepsScene, ChestPalaceScene, ChestReedsScene, ChestRiverScene, NestCareScene, PalaceGardenScene, RiverDawnScene, RiverHomeScene } from "./MusaBayiScenes";
 import { CamelScene, NearNightScene, OasisScene, PetCareScene, RockCarveScene, RockCityScene, ShalihWellScene, SproutLandScene, SwingTurnScene, ThreeDaysScene, TurnBoardScene } from "./ShalihScenes";
 import { AdGardenScene, AdPalaceScene, AdPathScene, AdPillarsScene, AdSafeScene, AdStrongScene, AdValleyScene, CloudComingScene, CreaturesScene, RainGiftScene, WestWindScene, WindDaysScene, WindHomeScene, WindSignsScene, WindValleyScene, WindowScene } from "./HudScenes";
+import { BloomScene, DawnLightScene, DuskLandScene, EarthEmptyScene, EarthGlobeScene, FireSoilScene, LearnScene, LeavesFallScene, LightPathScene, NamesScene, NightGlowScene, OneTreeScene, ParadiseScene, SalamHomeScene, SalamSkyScene, SoilScene, SpillScene } from "./AdamScenes";
 
 type VisualConfig = {
   component: React.FC<SceneProps>;
@@ -237,6 +238,24 @@ export const visuals: Record<VisualKey, VisualConfig> = {
   windowCloud: { component: WindowScene, avatar: true, captionsLeft: 330 },
   windowRain: { component: WindowScene, avatar: true, captionsLeft: 330 },
   windHome: { component: WindHomeScene, avatar: true, captionsLeft: 330 },
+  earthEmpty: { component: EarthEmptyScene, avatar: true, captionsLeft: 330 },
+  earthGlobe: { component: EarthGlobeScene, avatar: true, captionsLeft: 330 },
+  soil: { component: SoilScene, avatar: true, captionsLeft: 330 },
+  names: { component: NamesScene, avatar: true, captionsLeft: 330 },
+  learn: { component: LearnScene, avatar: true, captionsLeft: 330 },
+  salamSky: { component: SalamSkyScene, avatar: true, captionsLeft: 330 },
+  salamHome: { component: SalamHomeScene, avatar: true, captionsLeft: 330 },
+  duskLand: { component: DuskLandScene, avatar: true, captionsLeft: 330 },
+  fireSoil: { component: FireSoilScene, avatar: true, captionsLeft: 330 },
+  paradise: { component: ParadiseScene, avatar: true, captionsLeft: 330 },
+  oneTree: { component: OneTreeScene, avatar: true, captionsLeft: 330 },
+  treeDusk: { component: OneTreeScene, avatar: true, captionsLeft: 330 },
+  leavesFall: { component: LeavesFallScene, avatar: true, captionsLeft: 330 },
+  nightGlow: { component: NightGlowScene, avatar: true, captionsLeft: 330 },
+  spill: { component: SpillScene, avatar: true, captionsLeft: 330 },
+  dawnLight: { component: DawnLightScene, avatar: true, captionsLeft: 330 },
+  bloom: { component: BloomScene, avatar: true, captionsLeft: 330 },
+  lightPath: { component: LightPathScene, avatar: true, captionsLeft: 330 },
   doa: { component: DoaScene, avatar: false, captionsLeft: null },
   shore: { component: ShoreScene, avatar: true, captionsLeft: 330 },
   return: { component: ReturnScene, avatar: true, captionsLeft: 330 },
