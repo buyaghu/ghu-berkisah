@@ -638,16 +638,20 @@
     "paket": 17,
     "kisah": "adam",
     "judul": "Nabi Adam & Doa Taubat",
-    "status": "antri",
-    "catatan": "QC Ratri 12 Des: OK dengan catatan. QS. Al-Baqarah: 30–38; Al-A'raf: 11–25; Thaha: 115–123; Al-Kahfi: 50. Tinggi 60 hasta & nama Hawa: HR. Bukhari. 'Kalimat' Baqarah 37 = A'raf 23 disebut sebagai penafsiran ulama. Short2: doa QS. Al-A'raf: 23. HINDARI: jenis buah, ular & merak, tempat turun (India/Jeddah/Arafah), menyalahkan Hawa (Thaha 121: keduanya). Aurat (A'raf 22) dibahasakan halus. RISIKO VISUAL TERTINGGI: Adam, Hawa, malaikat sujud, Iblis hanya lewat narasi; storyboard ditinjau QC sebelum render.",
+    "status": "siap_rilis",
+    "catatan": "Diproduksi 2 Jan 2027 11.53–12.50 WIB (Claude, sesi terjadwal). Video 07:32 + 2 Shorts (114 dtk & 90 dtk) di repo privat rilis/2027-01-02/ (long 4 bagian, Shorts 3 bagian, sha256 di sha256.txt). Ayat dicocokkan ke terjemahan Kemenag (equran.id), hadits ke teks Bukhari 3326, 3330 & Muslim 2841. QC Ratri naskah & storyboard: lulus dengan 5 perbaikan wajib, semuanya diterapkan sebelum VO/render. Disebut terang sebagai penjelasan ulama: arti khalifah, sujud penghormatan, 'kalimat' Al-Baqarah 37. Cek: naskah ke ustadz (belum ada bukti), lafal doa Al-A'raf 23 & ta'awudz (belum didengar manusia), tanpa thumbnail kustom. Belum diunggah; menunggu tugas 'Upload YouTube harian' 15.01 WIB. Riwayat: QC Ratri 12 Des: OK dengan catatan. QS. Al-Baqarah: 30–38; Al-A'raf: 11–25; Thaha: 115–123; Al-Kahfi: 50. Tinggi 60 hasta & nama Hawa: HR. Bukhari. 'Kalimat' Baqarah 37 = A'raf 23 disebut sebagai penafsiran ulama. Short2: doa QS. Al-A'raf: 23. HINDARI: jenis buah, ular & merak, tempat turun (India/Jeddah/Arafah), menyalahkan Hawa (Thaha 121: keduanya). Aurat (A'raf 22) dibahasakan halus. RISIKO VISUAL TERTINGGI: Adam, Hawa, malaikat sujud, Iblis hanya lewat narasi; storyboard ditinjau QC sebelum render.",
     "tayang": {
       "long": "2027-01-02T16:30+07:00",
       "short1": "2027-01-03T16:30+07:00",
       "short2": "2027-01-04T16:30+07:00"
     },
-    "shorts": [],
+    "shorts": [
+      "Short-adam-1-pohon",
+      "Short-adam-2-doa"
+    ],
     "youtube": {},
-    "instagram": {}
+    "instagram": {},
+    "rilis_dir": "rilis/2027-01-02"
   },
   {
     "paket": 18,
